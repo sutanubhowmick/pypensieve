@@ -1,0 +1,63 @@
+[build-system]
+requires = ["hatchling>=1.27"]  # 1.27: the SPDX license field
+build-backend = "hatchling.build"
+
+[project]
+name = "pypensieve"
+dynamic = ["version"]
+description = "A private photo library that runs on your own computer (early development)"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [
+    { name = "Sutanu Bhowmick", email = "sutanu@sutanubhowmick.com" },
+]
+requires-python = ">=3.11"
+keywords = ["photos", "photo library", "local-first", "privacy"]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Graphics",
+]
+dependencies = [
+    "pillow>=10.3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff==0.16.7",
+]
+
+[project.scripts]
+pensieve = "pypensieve.cli:main"
+
+[project.urls]
+Repository = "https://github.com/sutanubhowmick/pypensieve"
+Issues = "https://github.com/sutanubhowmick/pypensieve/issues"
+Changelog = "https://github.com/sutanubhowmick/pypensieve/blob/main/CHANGELOG.md"
+
+[tool.hatch.version]
+path = "src/pypensieve/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pypensieve"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["pypensieve"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
