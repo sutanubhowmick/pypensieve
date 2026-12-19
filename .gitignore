@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Never commit photos, databases or models
+*.db
+*.db-shm
+*.db-wal
+*.npy
+*.onnx
+*.onnx.data
+*.pt
+*.pth
+/data/
+/weights/
+
+# Editors and systems
+.DS_Store
+.vscode/
+.idea/
