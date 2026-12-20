@@ -1,0 +1,53 @@
+site_name: Pensieve
+site_description: A private photo library that runs on your own computer.
+site_author: Sutanu Bhowmick
+site_url: https://sutanubhowmick.github.io/pypensieve/
+repo_url: https://github.com/sutanubhowmick/pypensieve
+repo_name: sutanubhowmick/pypensieve
+edit_uri: ""
+
+theme:
+  name: material
+  features:
+    - content.code.copy
+    - navigation.sections
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Light mode
+
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Using the app: app.md
+  - Command line: command-line.md
+  - Problems and limits: problems.md
+  - How it works: how-it-works.md
+  - Privacy: privacy.md
+  - About:
+      - Licenses: licenses.md
+      - Photo credits: photo-credits.md
+      - Changelog: changelog.md
+
+plugins:
+  - search
+
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+  - pymdownx.snippets:  # the privacy, license and changelog pages are the files in the main folder
+      base_path: [.]
+      check_paths: true
+
+validation:
+  links:
+    anchors: warn

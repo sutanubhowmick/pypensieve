@@ -1,0 +1,4585 @@
+3D CG rendering	0.65
+3D glasses	0.65
+abacus	0.65
+abalone	0.65
+monastery	0.65
+belly	0.65
+academy	0.65
+accessory	0.8
+accident	0.71
+accordion	0.75
+acorn	0.65
+acrylic paint	0.65
+act	0.65
+action	0.8
+action film	0.65
+activity	0.8
+actor	0.8
+adaptation	0.65
+add	0.65
+adhesive tape	0.65
+adjust	0.65
+adult	0.8
+adventure	0.65
+advertisement	0.8
+antenna	0.8
+aerobics	0.65
+spray can	0.65
+afro	0.65
+agriculture	0.65
+aid	0.65
+air conditioner	0.65
+air conditioning	0.65
+air sock	0.65
+aircraft cabin	0.65
+aircraft model	0.65
+air field	0.65
+air line	0.8
+airliner	0.65
+airman	0.65
+plane	0.9
+airplane window	0.65
+airport	0.9
+airport runway	0.65
+airport terminal	0.65
+airship	0.65
+airshow	0.65
+aisle	0.8
+alarm	0.65
+alarm clock	0.65
+mollymawk	0.65
+album	0.65
+album cover	0.65
+alcohol	0.61
+alcove	0.65
+algae	0.65
+alley	0.65
+almond	0.65
+aloe vera	0.65
+alp	0.8
+alpaca	0.65
+alphabet	0.65
+german shepherd	0.65
+altar	0.65
+amber	0.65
+ambulance	0.65
+bald eagle	0.65
+American shorthair	0.65
+amethyst	0.65
+amphitheater	0.65
+amplifier	0.65
+amusement park	0.65
+amusement ride	0.65
+anchor	0.65
+ancient	0.8
+anemone	0.65
+angel	0.8
+angle	0.8
+animal	0.7
+animal sculpture	0.65
+animal shelter	0.65
+animation	0.8
+animation film	0.65
+animator	0.65
+anime	0.8
+ankle	0.65
+anklet	0.65
+anniversary	0.65
+trench coat	0.65
+ant	0.65
+antelope	0.82
+antique	0.8
+antler	0.65
+anvil	0.65
+apartment	0.8
+ape	0.65
+app	0.8
+app icon	0.65
+appear	0.65
+appearance	0.65
+appetizer	0.65
+applause	0.65
+apple	0.9
+apple juice	0.65
+apple pie	0.65
+apple tree	0.65
+applesauce	0.65
+appliance	0.65
+appointment	0.65
+approach	0.65
+apricot	0.65
+apron	0.65
+aqua	0.65
+aquarium	0.8
+aquarium fish	0.65
+aqueduct	0.65
+arcade	0.65
+arcade machine	0.65
+arch	0.8
+arch bridge	0.65
+archaelogical excavation	0.65
+archery	0.65
+archipelago	0.65
+architect	0.65
+architecture	0.8
+archive	0.65
+archway	0.65
+area	0.8
+arena	0.65
+argument	0.65
+arm	0.8
+armadillo	0.65
+armband	0.65
+armchair	0.65
+armoire	0.65
+armor	0.65
+army	0.8
+army base	0.65
+army tank	0.65
+array	0.65
+arrest	0.65
+arrow	0.8
+art	0.8
+art exhibition	0.65
+art gallery	0.85
+art print	0.8
+art school	0.65
+art studio	0.65
+art vector illustration	0.65
+artichoke	0.65
+article	0.8
+artifact	0.65
+artist	0.8
+artists loft	0.65
+ash	0.65
+ashtray	0.65
+asia temple	0.65
+asparagus	0.65
+asphalt road	0.65
+assemble	0.65
+assembly	0.65
+assembly line	0.65
+association	0.65
+astronaut	0.65
+astronomer	0.65
+athlete	0.8
+athletic	0.65
+atlas	0.65
+atm	0.65
+atmosphere	0.65
+atrium	0.65
+attach	0.65
+fighter jet	0.65
+attend	0.8
+attraction	0.65
+atv	0.65
+eggplant	0.77
+auction	0.65
+audi	0.65
+audio	0.65
+auditorium	0.9
+aurora	0.65
+author	0.65
+auto factory	0.65
+auto mechanic	0.65
+auto part	0.65
+auto show	0.65
+auto showroom	0.65
+car battery	0.65
+automobile make	0.65
+automobile model	0.8
+motor vehicle	0.65
+autumn	0.89
+autumn forest	0.65
+autumn leave	0.8
+autumn park	0.65
+autumn tree	0.65
+avatar	0.65
+avenue	0.65
+aviator sunglasses	0.65
+avocado	0.65
+award	0.8
+award ceremony	0.65
+award winner	0.65
+shed	0.65
+ax	0.65
+azalea	0.65
+baboon	0.78
+baby	0.8
+baby bottle	0.65
+baby carriage	0.65
+baby clothe	0.65
+baby elephant	0.65
+baby food	0.65
+baby seat	0.65
+baby shower	0.65
+back	0.8
+backdrop	0.65
+backlight	0.65
+backpack	0.9
+backyard	0.8
+bacon	0.65
+badge	0.65
+badger	0.65
+badlands	0.65
+badminton	0.65
+badminton racket	0.65
+bag	0.8
+bagel	0.65
+bagpipe	0.65
+baguette	0.65
+bait	0.65
+baked goods	0.65
+baker	0.65
+bakery	0.65
+baking	0.65
+baking sheet	0.65
+balance	0.65
+balance car	0.65
+balcony	0.8
+ball	0.8
+ball pit	0.65
+ballerina	0.65
+ballet	0.65
+ballet dancer	0.65
+ballet skirt	0.65
+balloon	0.8
+balloon arch	0.65
+baseball player	0.8
+ballroom	0.65
+bamboo	0.9
+bamboo forest	0.65
+banana	0.83
+banana bread	0.65
+banana leaf	0.65
+banana tree	0.65
+band	0.8
+band aid	0.65
+bandage	0.65
+headscarf	0.8
+bandeau	0.65
+bangs	0.65
+bracelet	0.79
+balustrade	0.65
+banjo	0.65
+bank	0.8
+bank card	0.65
+bank vault	0.65
+banknote	0.65
+banner	0.89
+banquet	0.65
+banquet hall	0.65
+banyan tree	0.65
+baozi	0.65
+baptism	0.65
+bar	0.9
+bar code	0.65
+bar stool	0.65
+barbecue	0.86
+barbecue grill	0.65
+barbell	0.65
+barber	0.65
+barber shop	0.65
+barbie	0.65
+barge	0.65
+barista	0.65
+bark	0.65
+barley	0.65
+barn	0.8
+barn owl	0.65
+barn door	0.65
+barrel	0.8
+barricade	0.65
+barrier	0.65
+handcart	0.65
+bartender	0.65
+baseball	0.79
+baseball base	0.65
+baseball bat	0.63
+baseball hat	0.65
+baseball stadium	0.87
+baseball game	0.8
+baseball glove	0.46
+baseball pitcher	0.65
+baseball team	0.65
+baseball uniform	0.65
+basement	0.65
+basil	0.65
+basin	0.65
+basket	0.8
+basket container	0.65
+basketball	0.9
+basketball backboard	0.65
+basketball coach	0.65
+basketball court	0.9
+basketball game	0.65
+basketball hoop	0.65
+basketball player	0.8
+basketball stadium	0.65
+basketball team	0.65
+bass	0.65
+bass guitar	0.65
+bass horn	0.65
+bassist	0.65
+bat	0.65
+bath	0.8
+bath heater	0.65
+bath mat	0.65
+bath towel	0.65
+swimwear	0.65
+bathrobe	0.65
+bathroom	0.8
+bathroom accessory	0.65
+bathroom cabinet	0.65
+bathroom door	0.65
+bathroom mirror	0.65
+bathroom sink	0.65
+toilet paper	0.65
+bathroom window	0.65
+batman	0.8
+wand	0.65
+batter	0.65
+battery	0.65
+battle	0.8
+battle rope	0.65
+battleship	0.65
+bay	0.8
+bay bridge	0.65
+bay window	0.65
+bayberry	0.65
+bazaar	0.65
+beach	0.9
+beach ball	0.65
+beach chair	0.65
+beach house	0.65
+beach hut	0.65
+beach towel	0.65
+beach volleyball	0.65
+lighthouse	0.65
+bead	0.8
+beagle	0.65
+beak	0.65
+beaker	0.65
+beam	0.65
+bean	0.65
+bean bag chair	0.65
+beanbag	0.65
+bear	0.9
+bear cub	0.65
+beard	0.8
+beast	0.65
+beat	0.8
+beautiful	0.8
+beauty	0.8
+beauty salon	0.65
+beaver	0.65
+bed	0.84
+bedcover	0.65
+bed frame	0.65
+bedroom	0.79
+bedding	0.65
+bedpan	0.65
+bedroom window	0.65
+bedside lamp	0.65
+bee	0.8
+beech tree	0.65
+beef	0.65
+beekeeper	0.65
+beeper	0.65
+beer	0.8
+beer bottle	0.65
+beer can	0.65
+beer garden	0.65
+beer glass	0.65
+beer hall	0.65
+beet	0.65
+beetle	0.65
+beige	0.8
+clock	0.81
+bell pepper	0.65
+bell tower	0.8
+belt	0.65
+belt buckle	0.65
+bench	0.9
+bend	0.65
+bengal tiger	0.65
+bento	0.65
+beret	0.65
+berry	0.8
+berth	0.65
+beverage	0.65
+bib	0.65
+bibimbap	0.65
+bible	0.65
+bichon	0.65
+bicycle	0.9
+bicycle helmet	0.65
+bicycle wheel	0.65
+biker	0.8
+bidet	0.65
+big ben	0.65
+bike lane	0.65
+bike path	0.65
+bike racing	0.65
+bike ride	0.65
+bikini	0.9
+bikini top	0.65
+bill	0.65
+billard	0.65
+billboard	0.87
+billiard table	0.65
+bin	0.65
+binder	0.65
+binocular	0.65
+biology laboratory	0.65
+biplane	0.65
+birch	0.65
+birch tree	0.65
+bird	0.83
+bird bath	0.65
+bird feeder	0.65
+bird house	0.65
+bird nest	0.65
+birdbath	0.65
+bird cage	0.65
+birth	0.65
+birthday	0.77
+birthday cake	0.87
+birthday candle	0.65
+birthday card	0.65
+birthday party	0.8
+biscuit	0.8
+bishop	0.65
+bison	0.65
+bit	0.65
+bite	0.65
+black	0.85
+black sheep	0.65
+blackberry	0.68
+blackbird	0.65
+blackboard	0.8
+blacksmith	0.65
+blade	0.65
+blanket	0.75
+sports coat	0.8
+bleacher	0.65
+blender	0.65
+blessing	0.65
+blind	0.65
+eye mask	0.65
+flasher	0.65
+snowstorm	0.65
+block	0.8
+blog	0.65
+blood	0.65
+bloom	0.8
+blossom	0.8
+blouse	0.8
+blow	0.8
+hair drier	0.79
+blowfish	0.65
+blue	0.85
+blue artist	0.65
+blue jay	0.65
+blue sky	0.65
+blueberry	0.9
+bluebird	0.65
+pig	0.89
+board	0.8
+board eraser	0.65
+board game	0.65
+boardwalk	0.65
+boat	0.76
+boat deck	0.65
+boat house	0.65
+paddle	0.65
+boat ride	0.65
+bobfloat	0.65
+bobcat	0.65
+body	1
+bodyboard	0.65
+bodybuilder	0.65
+boiled egg	0.65
+boiler	0.65
+bolo tie	0.65
+bolt	0.65
+bomb	0.65
+bomber	0.65
+bonasa umbellu	0.65
+bone	0.8
+bonfire	0.65
+bonnet	0.65
+bonsai	0.65
+book	0.9
+book cover	0.65
+bookcase	0.89
+folder	0.7
+bookmark	0.65
+bookshelf	0.65
+bookstore	0.65
+boom microphone	0.65
+boost	0.65
+boot	0.8
+border	0.8
+Border collie	0.65
+botanical garden	0.65
+bottle	0.71
+bottle cap	0.65
+bottle opener	0.65
+bottle screw	0.65
+bougainvillea	0.65
+boulder	0.65
+bouquet	0.8
+boutique	0.65
+boutique hotel	0.65
+bow	0.8
+bow tie	0.65
+bow window	0.65
+bowl	0.9
+bowling	0.65
+bowling alley	0.65
+bowling ball	0.65
+bowling equipment	0.65
+box	0.8
+box girder bridge	0.65
+box turtle	0.65
+boxer	0.65
+underdrawers	0.65
+boxing	0.65
+boxing glove	0.65
+boxing ring	0.65
+boy	0.8
+brace	0.65
+bracket	0.65
+braid	0.8
+brain	0.8
+brake	0.65
+brake light	0.65
+branch	0.8
+brand	0.8
+brandy	0.65
+brass	0.65
+brass plaque	0.65
+bread	0.8
+breadbox	0.65
+break	0.8
+breakfast	0.8
+seawall	0.65
+chest	0.8
+brewery	0.65
+brick	0.8
+brick building	0.8
+wall	0.9
+brickwork	0.65
+wedding dress	0.85
+bride	0.8
+groom	0.8
+bridesmaid	0.8
+bridge	0.9
+bridle	0.65
+briefcase	0.65
+bright	0.8
+brim	0.65
+broach	0.65
+broadcasting	0.65
+broccoli	0.75
+bronze	0.65
+bronze medal	0.65
+bronze sculpture	0.65
+bronze statue	0.65
+brooch	0.65
+creek	0.65
+broom	0.65
+broth	0.65
+brown	0.8
+brown bear	0.65
+brownie	0.65
+brunch	0.65
+brunette	0.65
+brush	0.65
+coyote	0.65
+brussels sprout	0.65
+bubble	0.65
+bubble gum	0.65
+bubble tea	0.65
+bucket cabinet	0.65
+shield	0.65
+bud	0.65
+buddha	0.65
+buffalo	0.65
+buffet	0.65
+bug	0.65
+build	0.8
+builder	0.65
+building	0.8
+building block	0.65
+building facade	0.65
+building material	0.65
+lamp	0.63
+bull	0.65
+bulldog	0.65
+bullet	0.65
+bullet train	0.65
+bulletin board	0.65
+bulletproof vest	0.65
+bullfighting	0.65
+megaphone	0.65
+bullring	0.65
+bumblebee	0.65
+bumper	0.65
+roll	0.8
+bundle	0.65
+bungee	0.65
+bunk bed	0.65
+bunker	0.65
+bunny	0.8
+buoy	0.65
+bureau	0.65
+burial chamber	0.65
+burn	0.8
+burrito	0.65
+bus	0.88
+bus driver	0.65
+bus interior	0.65
+bus station	0.65
+bus stop	0.65
+bus window	0.65
+bush	0.8
+business	0.8
+business card	0.71
+business executive	0.65
+business suit	0.65
+business team	0.65
+business woman	0.8
+businessman	0.8
+bust	0.65
+butcher	0.65
+butchers shop	0.65
+butte	0.65
+butter	0.65
+cream	0.8
+butterfly	0.9
+butterfly house	0.65
+button	0.8
+buttonwood	0.65
+buy	0.65
+taxi	0.65
+cabana	0.65
+cabbage	0.65
+cabin	0.8
+cabin car	0.65
+cabinet	0.71
+cabinetry	0.65
+cable	0.8
+cable car	0.76
+cactus	0.85
+cafe	0.8
+canteen	0.65
+cage	0.65
+cake	0.8
+cake stand	0.65
+calculator	0.79
+caldron	0.65
+calendar	0.75
+calf	0.65
+call	0.8
+phone box	0.65
+calligraphy	0.86
+calm	0.65
+camcorder	0.65
+camel	0.9
+camera	0.9
+camera lens	0.65
+camouflage	0.65
+camp	0.65
+camper	0.65
+campfire	0.65
+camping	0.73
+campsite	0.65
+campus	0.65
+can	0.65
+can opener	0.65
+canal	0.8
+canary	0.65
+cancer	0.65
+candle	0.9
+candle holder	0.65
+candy	0.85
+candy bar	0.65
+candy cane	0.65
+candy store	0.65
+cane	0.65
+jar	0.8
+cannon	0.75
+canopy	0.65
+canopy bed	0.65
+cantaloupe	0.65
+cantilever bridge	0.65
+canvas	0.8
+canyon	0.85
+cap	0.8
+cape	0.65
+cape cod	0.65
+cappuccino	0.65
+capsule	0.65
+captain	0.65
+capture	0.65
+car	0.77
+car dealership	0.65
+car door	0.65
+car interior	0.65
+car logo	0.65
+car mirror	0.65
+parking lot	0.86
+car seat	0.65
+car show	0.65
+car wash	0.65
+car window	0.65
+caramel	0.65
+card	0.8
+card game	0.65
+cardboard	0.6
+cardboard box	0.65
+cardigan	0.65
+cardinal	0.65
+cargo	0.65
+cargo aircraft	0.65
+cargo ship	0.65
+caribbean	0.65
+carnation	0.65
+carnival	0.65
+carnivore	0.65
+carousel	0.74
+carp	0.65
+carpenter	0.65
+carpet	0.67
+slipper	0.65
+house finch	0.65
+coach	0.8
+dalmatian	0.65
+aircraft carrier	0.65
+carrot	0.85
+carrot cake	0.65
+carry	0.8
+cart	0.65
+carton	0.65
+cartoon	0.84
+cartoon character	0.8
+cartoon illustration	0.8
+cartoon style	0.8
+carve	0.8
+case	0.8
+cash	0.65
+cashew	0.65
+casino	0.65
+casserole	0.65
+cassette	0.65
+cassette deck	0.65
+plaster bandage	0.8
+casting	0.65
+castle	0.9
+cat	0.9
+cat bed	0.65
+cat food	0.65
+cat furniture	0.65
+cat tree	0.65
+catacomb	0.65
+catamaran	0.65
+catamount	0.65
+catch	0.8
+catcher	0.65
+caterpillar	0.65
+catfish	0.65
+cathedral	0.8
+cattle	0.89
+catwalk	0.65
+catwalk show	0.65
+cauliflower	0.65
+cave	0.83
+caviar	0.65
+CD	0.65
+CD player	0.65
+cedar	0.65
+ceiling	0.6
+ceiling fan	0.65
+celebrate	0.8
+celebration	0.8
+celebrity	0.8
+celery	0.65
+cello	0.65
+smartphone	0.89
+cement	0.65
+graveyard	0.65
+centerpiece	0.65
+centipede	0.65
+ceramic	0.8
+ceramic tile	0.65
+cereal	0.65
+ceremony	0.8
+certificate	0.65
+chain	0.8
+chain saw	0.65
+chair	0.77
+chairlift	0.65
+daybed	0.65
+chalet	0.65
+chalice	0.65
+chalk	0.65
+chamber	0.65
+chameleon	0.65
+champagne	0.65
+champagne flute	0.65
+champion	0.65
+championship	0.65
+chandelier	0.65
+changing table	0.65
+channel	0.65
+chap	0.65
+chapel	0.65
+character sculpture	0.65
+charcoal	0.65
+charge	0.65
+charger	0.65
+chariot	0.65
+charity	0.65
+charity event	0.65
+charm	0.65
+graph	0.87
+chase	0.65
+chassis	0.65
+check	0.65
+checkbook	0.65
+chessboard	0.65
+checklist	0.65
+cheer	0.65
+cheerlead	0.65
+cheese	0.74
+cheeseburger	0.65
+cheesecake	0.65
+cheetah	0.66
+chef	0.89
+chemical compound	0.65
+chemist	0.65
+chemistry	0.65
+chemistry lab	0.65
+cheongsam	0.65
+cherry	0.65
+cherry blossom	0.65
+cherry tomato	0.65
+cherry tree	0.65
+chess	0.65
+chestnut	0.65
+chicken	0.9
+chicken breast	0.65
+chicken coop	0.65
+chicken salad	0.65
+chicken wing	0.65
+garbanzo	0.65
+chiffonier	0.65
+chihuahua	0.65
+child	0.84
+child actor	0.65
+childs room	0.65
+chile	0.65
+chili dog	0.65
+chimney	0.65
+chimpanzee	0.65
+chinaware	0.65
+chinese cabbage	0.65
+chinese garden	0.65
+chinese knot	0.65
+chinese rose	0.65
+chinese tower	0.65
+chip	0.65
+chipmunk	0.65
+chisel	0.65
+chocolate	0.8
+chocolate bar	0.65
+chocolate cake	0.65
+chocolate chip	0.65
+chocolate chip cookie	0.65
+chocolate milk	0.65
+chocolate mousse	0.65
+truffle	0.65
+choir	0.65
+kitchen knife	0.65
+cutting board	0.8
+chopstick	0.65
+christmas	0.88
+christmas ball	0.65
+christmas card	0.65
+christmas decoration	0.8
+christmas dinner	0.65
+christmas eve	0.65
+christmas hat	0.7
+christmas light	0.65
+christmas market	0.65
+christmas ornament	0.65
+christmas tree	0.9
+chrysanthemum	0.65
+church	0.9
+church tower	0.65
+cider	0.65
+cigar	0.65
+cigar box	0.65
+cigarette	0.65
+cigarette case	0.65
+waistband	0.65
+cinema	0.8
+photographer	0.8
+cinnamon	0.65
+circle	0.8
+circuit	0.65
+circuit board	0.65
+circus	0.65
+water tank	0.65
+citrus fruit	0.65
+city	0.8
+city bus	0.65
+city hall	0.65
+city nightview	0.65
+city park	0.65
+city skyline	0.65
+city square	0.65
+city street	0.82
+city wall	0.65
+city view	0.65
+clam	0.65
+clarinet	0.65
+clasp	0.65
+class	0.8
+classic	0.8
+classroom	0.9
+clavicle	0.65
+claw	0.65
+clay	0.65
+pottery	0.65
+clean	0.8
+clean room	0.65
+cleaner	0.65
+cleaning product	0.65
+clear	0.8
+cleat	0.65
+clementine	0.65
+client	0.65
+cliff	0.8
+climb	0.8
+climb mountain	0.65
+climber	0.65
+clinic	0.65
+clip	0.65
+clip art	0.65
+clipboard	0.65
+clipper	0.65
+clivia	0.65
+cloak	0.65
+clogs	0.65
+close-up	0.8
+closet	0.8
+cloth	0.65
+clothe	0.8
+clothing	0.8
+clothespin	0.65
+clothesline	0.65
+clothing store	0.65
+cloud	0.75
+cloud forest	0.65
+cloudy	0.7
+clover	0.9
+joker	0.8
+clown fish	0.65
+club	0.65
+clutch	0.65
+clutch bag	0.65
+coal	0.65
+coast	0.8
+coat	0.8
+coatrack	0.65
+cob	0.65
+cock	0.65
+cockatoo	0.65
+cocker	0.65
+cockpit	0.65
+roach	0.65
+cocktail	0.88
+cocktail dress	0.65
+cocktail shaker	0.65
+cocktail table	1
+cocoa	0.65
+coconut	0.65
+coconut tree	0.65
+coffee	0.8
+coffee bean	0.65
+coffee cup	0.8
+coffee machine	0.65
+coffee shop	0.65
+coffeepot	0.65
+coffin	0.65
+cognac	0.65
+spiral	0.8
+coin	0.8
+coke	0.65
+colander	0.65
+cold	0.8
+slaw	0.65
+collaboration	0.65
+collage	0.8
+collection	0.8
+college student	0.65
+sheepdog	0.65
+crash	0.8
+color	0.8
+coloring book	0.65
+coloring material	0.65
+pony	0.65
+pillar	0.65
+comb	0.65
+combination lock	0.65
+comic	0.8
+comedy	0.65
+comedy film	0.65
+comet	0.65
+comfort	0.65
+comfort food	0.65
+comic book	0.65
+comic book character	0.65
+comic strip	0.65
+commander	0.65
+commentator	0.65
+community	0.8
+commuter	0.65
+company	0.8
+compass	0.65
+compete	0.8
+contest	0.8
+competitor	0.65
+composer	0.8
+composition	0.65
+compost	0.65
+computer	0.71
+computer box	0.65
+computer chair	0.65
+computer desk	0.65
+keyboard	0.79
+computer monitor	0.65
+computer room	0.65
+computer screen	0.65
+computer tower	0.65
+concept car	0.65
+concert	0.89
+concert hall	0.65
+conch	0.65
+concrete	0.8
+condiment	0.65
+condom	0.65
+condominium	0.65
+conductor	0.65
+cone	0.65
+meeting	0.8
+conference center	0.65
+conference hall	0.65
+meeting room	0.9
+confetti	0.65
+conflict	0.65
+confluence	0.65
+connect	0.65
+connector	0.65
+conservatory	0.65
+constellation	0.65
+construction site	0.65
+construction worker	0.65
+contain	0.8
+container	0.65
+container ship	0.65
+continent	0.65
+profile	0.8
+contract	0.65
+control	0.8
+control tower	0.65
+convenience store	0.65
+convention	0.65
+conversation	0.65
+converter	0.65
+convertible	0.65
+transporter	0.65
+cook	0.8
+cooking	0.65
+cooking spray	0.65
+cooker	0.65
+cool	0.8
+cooler	0.65
+copper	0.65
+copy	0.65
+coral	0.9
+coral reef	0.65
+rope	0.8
+corded phone	0.65
+liquor	0.65
+corgi	0.65
+cork	0.65
+corkboard	0.65
+cormorant	0.65
+corn	0.88
+corn field	0.65
+cornbread	0.65
+corner	0.8
+trumpet	0.65
+cornice	0.65
+cornmeal	0.65
+corral	0.65
+corridor	0.65
+corset	0.65
+cosmetic	0.65
+cosmetics brush	0.65
+cosmetics mirror	0.65
+cosplay	0.65
+costume	0.8
+costumer film designer	0.65
+infant bed	0.65
+cottage	0.8
+cotton	0.65
+cotton candy	0.65
+couch	0.82
+countdown	0.65
+counter	0.9
+counter top	0.65
+country artist	0.65
+country house	0.65
+country lane	0.65
+country pop artist	0.65
+countryside	0.8
+coupe	0.65
+couple	0.8
+couple photo	0.65
+courgette	0.65
+course	0.65
+court	0.8
+courthouse	0.65
+courtyard	0.9
+cousin	0.65
+coverall	0.65
+cow	0.88
+cowbell	0.65
+cowboy	0.65
+cowboy boot	0.65
+cowboy hat	0.65
+crab	0.9
+crabmeat	0.65
+crack	0.65
+cradle	0.65
+craft	0.8
+craftsman	0.65
+cranberry	0.65
+crane	0.65
+crape	0.65
+crapper	0.65
+crate	0.65
+crater lake	0.65
+lobster	0.9
+crayon	0.65
+cream cheese	0.65
+cream pitcher	0.65
+create	0.65
+creature	0.8
+credit card	0.65
+crescent	0.65
+croissant	0.65
+crest	0.65
+crew	0.65
+cricket	0.65
+cricket ball	0.65
+cricket team	0.65
+cricketer	0.65
+crochet	0.65
+crock pot	0.65
+crocodile	0.89
+crop	0.65
+crop top	0.65
+cross	0.8
+crossbar	0.65
+crossroad	0.65
+crosstalk	0.65
+crosswalk	0.87
+crouton	0.65
+crow	0.66
+crowbar	0.65
+crowd	0.84
+crowded	0.65
+crown	0.8
+crt screen	0.65
+crucifix	0.65
+cruise	0.65
+cruise ship	0.65
+cruiser	0.65
+crumb	0.65
+crush	0.65
+crutch	0.65
+crystal	0.65
+cub	0.65
+cube	0.65
+cucumber	0.84
+cue	0.65
+cuff	0.65
+cufflink	0.65
+cuisine	0.65
+farmland	0.65
+cup	0.9
+cupcake	0.8
+cupid	0.65
+curb	0.65
+curl	0.65
+hair roller	0.65
+currant	0.65
+currency	0.5
+curry	0.65
+curtain	0.64
+curve	0.65
+pad	0.65
+customer	0.8
+cut	0.8
+cutlery	0.65
+cycle	0.65
+cycling	0.65
+cyclone	0.65
+cylinder	0.65
+cymbal	0.65
+cypress	0.65
+cypress tree	0.65
+dachshund	0.81
+daffodil	0.65
+dagger	0.65
+dahlia	0.65
+daikon	0.65
+dairy	0.65
+daisy	0.65
+dam	0.65
+damage	0.65
+damp	0.65
+dance	0.8
+dance floor	0.65
+dance room	0.65
+dancer	0.8
+dandelion	0.65
+dark	0.8
+darkness	0.8
+dart	0.65
+dartboard	0.65
+dashboard	0.65
+date	0.8
+daughter	0.8
+dawn	0.65
+day bed	0.65
+daylight	0.8
+deadbolt	0.65
+death	0.65
+debate	0.65
+debris	0.65
+decanter	0.65
+deck	0.8
+decker bus	0.65
+decor	0.8
+decorate	0.8
+decorative picture	0.65
+deer	0.84
+defender	0.65
+deity	0.65
+delicatessen	0.65
+deliver	0.65
+demolition	0.65
+monster	0.8
+demonstration	0.65
+den	0.65
+denim jacket	0.65
+dentist	0.65
+department store	0.65
+depression	0.65
+derby	0.65
+dermopathy	0.65
+desert	0.9
+desert road	0.65
+design	0.8
+designer	0.65
+table	0.85
+table lamp	0.65
+desktop	0.65
+desktop computer	0.65
+dessert	0.9
+destruction	0.65
+detective	0.65
+detergent	0.65
+dew	0.65
+dial	0.65
+diamond	0.8
+diaper	0.65
+diaper bag	0.65
+journal	0.65
+die	0.73
+diet	0.65
+excavator	0.65
+number	0.8
+digital clock	0.65
+dill	0.65
+dinner	0.8
+rowboat	0.65
+dining room	0.8
+dinner party	0.65
+dinning table	0.65
+dinosaur	0.86
+dip	0.65
+diploma	0.65
+direct	0.65
+director	0.65
+dirt	0.87
+dirt bike	0.65
+dirt field	0.65
+dirt road	0.8
+dirt track	0.65
+disaster	0.65
+disciple	0.65
+disco	0.65
+disco ball	0.65
+discotheque	0.65
+disease	0.65
+plate	0.8
+dish antenna	0.65
+dish washer	0.65
+dishrag	0.65
+dishes	0.65
+dishsoap	0.65
+Disneyland	0.65
+dispenser	0.65
+display	0.8
+display window	0.65
+trench	0.65
+dive	0.8
+diver	0.65
+diving board	0.65
+paper cup	0.65
+dj	0.65
+doberman	0.65
+dock	0.8
+doctor	0.8
+document	0.8
+documentary	0.65
+dog	0.9
+dog bed	0.65
+dog breed	0.65
+dog collar	0.65
+dog food	0.65
+dog house	0.65
+doll	0.65
+dollar	0.8
+dollhouse	0.65
+dolly	0.65
+dolphin	0.82
+dome	0.8
+domicile	0.65
+domino	0.65
+donkey	0.65
+donut	0.84
+doodle	0.9
+door	0.9
+door handle	0.65
+doormat	0.65
+doorplate	0.65
+doorway	0.65
+dormitory	0.65
+dough	0.65
+downtown	0.65
+dozer	0.65
+drag	0.65
+dragon	0.8
+dragonfly	0.64
+drain	0.65
+drama	0.65
+drama film	0.65
+draw	0.8
+drawer	0.8
+drawing	0.87
+drawing pin	0.65
+pigtail	0.65
+dress	0.78
+dress hat	0.65
+dress shirt	0.65
+dress shoe	0.65
+dress suit	0.65
+dresser	0.65
+dressing room	0.65
+dribble	0.65
+drift	0.65
+driftwood	0.65
+drill	0.65
+drink	0.8
+drinking water	0.65
+drive	0.8
+driver	0.8
+driveway	0.8
+drone	0.65
+drop	0.8
+droplight	0.65
+dropper	0.65
+drought	0.65
+medicine	0.8
+pharmacy	0.65
+drum	0.9
+drummer	0.65
+drumstick	0.65
+dry	0.8
+duchess	0.65
+duck	0.85
+duckbill	0.65
+duckling	0.65
+duct tape	0.65
+dude	0.65
+duet	0.65
+duffel	0.65
+canoe	0.65
+dumbbell	0.74
+dumpling	0.65
+dune	0.8
+dunk	0.65
+durian	0.65
+dusk	0.8
+dust	0.65
+garbage truck	0.65
+dustpan	0.65
+duvet	0.65
+DVD	0.65
+dye	0.65
+eagle	0.65
+ear	0.8
+earmuff	0.65
+earphone	0.88
+earplug	0.65
+earring	0.65
+earthquake	0.65
+easel	0.65
+easter	0.65
+easter bunny	0.65
+easter egg	0.83
+eat	0.89
+restaurant	0.89
+eclair	0.65
+eclipse	0.65
+ecosystem	0.65
+edit	0.65
+education	0.65
+educator	0.65
+eel	0.65
+egg	0.9
+egg roll	0.65
+egg tart	0.65
+eggbeater	0.65
+egret	0.65
+Eiffel tower	0.65
+elastic band	0.65
+senior	0.8
+electric chair	0.65
+electric drill	0.65
+electrician	0.65
+electricity	0.65
+electron	0.65
+electronic	0.65
+elephant	0.86
+elevation map	0.65
+elevator	0.65
+elevator car	0.65
+elevator door	0.65
+elevator lobby	0.65
+elevator shaft	0.65
+embankment	0.65
+embassy	0.65
+embellishment	0.65
+ember	0.65
+emblem	0.8
+embroidery	0.65
+emerald	0.65
+emergency	0.65
+emergency service	0.65
+emergency vehicle	0.65
+emotion	0.65
+Empire State Building	0.65
+enamel	0.65
+enclosure	0.65
+side table	0.65
+energy	0.65
+engagement	0.65
+engagement ring	0.8
+engine	0.8
+engine room	0.65
+engineer	0.65
+engineering	0.65
+english shorthair	0.65
+ensemble	0.65
+enter	0.65
+entertainer	0.65
+entertainment	0.65
+entertainment center	0.65
+entrance	0.8
+entrance hall	0.65
+envelope	0.65
+equestrian	0.65
+equipment	0.65
+eraser	0.65
+erhu	0.65
+erosion	0.65
+escalator	0.65
+escargot	0.65
+espresso	0.65
+estate	0.8
+estuary	0.65
+eucalyptus tree	0.65
+evening	0.8
+evening dress	0.65
+evening light	0.65
+evening sky	0.65
+evening sun	0.65
+event	0.8
+evergreen	0.65
+ewe	0.65
+excavation	0.65
+exercise	0.8
+exhaust hood	0.65
+exhibition	0.8
+exit	0.65
+explorer	0.65
+explosion	0.65
+extension cord	0.65
+extinguisher	0.65
+extractor	0.65
+extrude	0.65
+eye	0.8
+eye shadow	0.65
+eyebrow	0.65
+eyeliner	0.65
+fabric	0.8
+fabric store	0.65
+facade	0.8
+face	0.8
+face close-up	0.65
+face powder	0.65
+face towel	0.65
+facial tissue holder	0.65
+facility	0.65
+factory	0.8
+factory workshop	0.65
+fair	0.65
+fairground	0.65
+fairy	0.65
+falcon	0.65
+fall	0.8
+family	0.8
+family car	0.65
+family photo	0.65
+family room	0.65
+fan	0.8
+fang	0.65
+farm	0.8
+farmer	0.8
+farmer market	0.65
+farmhouse	0.65
+fashion	0.8
+fashion accessory	0.65
+fashion designer	0.65
+fashion girl	0.65
+fashion illustration	0.65
+fashion look	0.65
+fashion model	0.65
+fashion show	0.8
+fast food	0.65
+fastfood restaurant	0.65
+father	0.8
+faucet	0.85
+fault	0.65
+fauna	0.65
+fawn	0.65
+fax	0.65
+feast	0.65
+feather	0.8
+fedora	0.65
+feed	0.8
+feedbag	0.65
+feeding	0.65
+feeding chair	0.65
+feline	0.65
+mountain lion	0.65
+fence	0.8
+fender	0.65
+fern	0.65
+ferret	0.65
+ferris wheel	0.9
+ferry	0.65
+fertilizer	0.65
+festival	0.9
+fiber	0.65
+fiction	0.65
+fiction book	0.65
+field	0.9
+field road	0.65
+fig	0.65
+fight	0.8
+figure skater	0.65
+figurine	0.65
+file	0.65
+file photo	0.65
+file cabinet	0.65
+fill	0.8
+film camera	0.65
+film director	0.8
+film format	0.65
+film premiere	0.65
+film producer	0.65
+filming	0.65
+filter	0.65
+fin	0.65
+hand	0.8
+finish line	0.65
+fir	0.65
+fir tree	0.65
+fire	0.86
+fire alarm	0.65
+fire department	0.65
+fire truck	0.65
+fire escape	0.65
+fire hose	0.65
+fire pit	0.65
+fire station	0.65
+firecracker	0.65
+fireman	0.87
+fireplace	0.8
+firework	0.84
+firework display	0.65
+first-aid kit	0.65
+fish	0.8
+fish boat	0.65
+fish market	0.65
+fish pond	0.65
+fishbowl	0.65
+fisherman	0.8
+fishing	0.65
+fishing boat	0.8
+fishing net	0.65
+fishing pole	0.65
+fishing village	0.65
+fitness	0.65
+fitness course	0.65
+five	0.8
+fixture	0.65
+fjord	0.65
+flag	0.8
+flag pole	0.65
+flake	0.65
+flame	0.8
+flamingo	0.81
+flannel	0.65
+flap	0.65
+flare	0.65
+flash	0.8
+flask	0.65
+flat	0.8
+flatfish	0.65
+flavor	0.65
+flea	0.65
+flea market	0.65
+fleet	0.65
+flight	0.8
+flight attendant	0.65
+flip	0.65
+flip-flop	0.65
+flipchart	0.65
+float	0.8
+flock	0.8
+flood	0.65
+floor	0.7
+floor fan	0.65
+floor mat	0.65
+floor plan	0.8
+floor window	0.65
+floral arrangement	0.65
+florist	0.65
+floss	0.65
+flour	0.65
+flow	0.8
+flower	0.82
+flower basket	0.65
+flower bed	0.65
+flower box	0.65
+flower field	0.65
+flower girl	0.65
+flower market	0.65
+fluid	0.65
+flush	0.65
+flute	0.65
+fly	0.8
+fly fishing	0.65
+flyer	0.65
+horse	0.87
+foam	0.65
+fog	0.9
+foggy	0.8
+foie gra	0.65
+foil	0.65
+folding chair	0.65
+leaf	0.9
+folk artist	0.65
+folk dance	0.65
+folk rock artist	0.65
+fondant	0.65
+hotpot	0.65
+font	0.8
+food	0.7
+food coloring	0.65
+food court	0.65
+food processor	0.65
+food stand	0.65
+food truck	0.65
+foosball	0.65
+foot	0.8
+foot bridge	0.65
+football	0.9
+football coach	0.65
+football college game	0.65
+football match	0.65
+football field	0.65
+football game	0.65
+football helmet	0.65
+football player	0.8
+football stadium	0.65
+football team	0.8
+path	0.8
+footprint	0.65
+footrest	0.65
+footstall	0.65
+footwear	0.65
+forbidden city	0.65
+ford	0.65
+forehead	0.65
+forest	0.85
+forest fire	0.65
+forest floor	0.65
+forest path	0.65
+forest road	0.65
+forge	0.65
+fork	0.73
+forklift	0.65
+form	0.8
+formal garden	0.65
+formation	0.65
+formula 1	0.65
+fort	0.65
+fortification	0.65
+forward	0.65
+fossil	0.65
+foundation	0.65
+fountain	0.9
+fountain pen	0.65
+fox	0.89
+frame	0.8
+freckle	0.65
+highway	0.9
+lorry	0.65
+French	1
+French bulldog	0.65
+French fries	0.65
+French toast	0.65
+freshener	0.65
+fridge	0.9
+fried chicken	0.65
+fried egg	0.65
+fried rice	0.65
+friendship	0.65
+frisbee	0.89
+frog	0.89
+frost	0.65
+frosting	0.65
+frosty	0.65
+frozen	0.8
+fruit	0.75
+fruit cake	0.65
+fruit dish	0.65
+fruit market	0.65
+fruit salad	0.65
+fruit stand	0.65
+fruit tree	0.65
+fruits shop	0.65
+fry	0.8
+frying pan	0.65
+fudge	0.65
+fuel	0.65
+fume hood	0.65
+fun	0.8
+funeral	0.65
+fungi	0.65
+funnel	0.65
+fur	0.65
+fur coat	0.65
+furniture	0.8
+futon	0.65
+gadget	0.65
+muzzle	0.65
+galaxy	0.8
+gallery	0.8
+game	0.8
+game board	0.65
+game controller	0.65
+ham	0.88
+gang	0.65
+garage	0.8
+garage door	0.65
+garage kit	0.65
+garbage	0.8
+garden	0.85
+garden asparagus	0.65
+garden hose	0.65
+garden spider	0.65
+gardener	0.65
+gardening	0.65
+garfield	0.65
+gargoyle	0.65
+wreath	0.8
+garlic	0.65
+garment	0.65
+gas	0.8
+gas station	0.9
+gas stove	0.57
+gasmask	0.65
+collect	0.8
+gathering	0.65
+gauge	0.65
+gazebo	0.65
+gear	0.8
+gecko	0.65
+geisha	0.65
+gel	0.65
+general store	0.65
+generator	0.65
+geranium	0.65
+ghost	0.65
+gift	0.8
+gift bag	0.65
+gift basket	0.65
+gift box	0.8
+gift card	0.65
+gift shop	0.65
+gift wrap	0.65
+gig	0.65
+gin	0.65
+ginger	0.65
+gingerbread	0.65
+gingerbread house	0.65
+ginkgo tree	0.65
+giraffe	0.9
+girl	0.8
+give	0.8
+glacier	0.79
+gladiator	0.65
+glass bead	0.65
+glass bottle	0.8
+glass bowl	0.65
+glass box	0.65
+glass building	0.65
+glass door	0.65
+glass floor	0.65
+glass house	0.65
+glass jar	0.65
+glass plate	0.65
+glass table	0.65
+glass vase	0.65
+glass wall	0.65
+glass window	0.8
+glasses	0.65
+glaze	0.65
+glider	0.65
+earth	0.8
+glove	0.89
+glow	0.8
+glue pudding	0.65
+go	0.8
+go for	0.65
+goal	0.8
+goalkeeper	0.65
+goat	0.81
+goat cheese	0.65
+gobi	0.65
+goggles	0.65
+gold	0.8
+gold medal	0.65
+Golden Gate Bridge	0.65
+golden retriever	0.65
+goldfish	0.65
+golf	0.89
+golf cap	0.65
+golf cart	0.65
+golf club	0.65
+golf course	0.65
+golfer	0.65
+goose	0.89
+gorilla	0.84
+gothic	0.65
+gourd	0.65
+government	0.65
+government agency	0.65
+gown	0.8
+graduate	0.65
+graduation	0.9
+grain	0.65
+grampus	0.65
+grand prix	0.65
+grandfather	0.65
+grandmother	0.65
+grandparent	0.65
+granite	0.65
+granola	0.65
+grape	0.89
+grapefruit	0.65
+wine	0.8
+grass	0.83
+grasshopper	0.65
+grassland	0.65
+grassy	0.8
+grater	0.65
+grave	0.65
+gravel	0.72
+gravestone	0.65
+gravy	0.65
+gravy boat	0.65
+gray	0.8
+graze	0.8
+grazing	0.65
+green	0.8
+greenery	0.65
+greet	0.65
+greeting	0.65
+greeting card	0.8
+greyhound	0.65
+grid	0.65
+griddle	0.65
+grill	0.8
+grille	0.65
+grilled eel	0.65
+grind	0.65
+grinder	0.65
+grits	0.65
+grocery bag	0.65
+grotto	0.65
+ground squirrel	0.65
+group	1
+group photo	0.65
+grove	0.65
+grow	0.8
+guacamole	0.65
+guard	0.65
+guard dog	0.65
+guest house	0.65
+guest room	0.65
+guide	0.8
+guinea pig	0.65
+guitar	0.9
+guitarist	0.65
+gulf	0.65
+gull	0.89
+gun	0.65
+gundam	0.65
+gurdwara	0.65
+guzheng	0.65
+gym	0.9
+gymnast	0.65
+habitat	0.65
+hacker	0.65
+hail	0.65
+hair	0.8
+hair color	0.65
+hair spray	0.65
+hairbrush	0.65
+haircut	0.65
+hairgrip	0.65
+hairnet	0.65
+hairpin	0.65
+hairstyle	0.8
+half	0.8
+hall	0.65
+halloween	0.69
+halloween costume	0.8
+halloween pumpkin	0.65
+halter top	0.65
+hamburg	0.65
+hamburger	0.9
+hami melon	0.65
+hammer	0.65
+hammock	0.65
+hamper	0.65
+hamster	0.71
+hand dryer	0.65
+hand glass	0.65
+hand towel	0.65
+handbag	0.88
+handball	0.65
+handcuff	0.65
+handgun	0.65
+handkerchief	0.65
+handle	0.8
+handsaw	0.65
+handshake	0.65
+handstand	0.65
+handwriting	0.85
+hanfu	0.65
+hang	0.8
+hangar	0.65
+hanger	0.65
+happiness	0.65
+harbor	0.8
+harbor seal	0.65
+hard rock artist	0.65
+hardback book	0.65
+safety helmet	0.65
+hardware	0.65
+hardware store	0.65
+hardwood	0.65
+hardwood floor	0.65
+mouth organ	0.65
+pipe organ	0.65
+harpsichord	0.65
+harvest	0.65
+harvester	0.65
+hassock	0.65
+hat	0.87
+hatbox	0.65
+hautboy	0.65
+hawthorn	0.65
+hay	0.65
+hayfield	0.65
+hazelnut	0.65
+head	0.8
+head coach	0.65
+headlight	0.65
+headboard	0.65
+headdress	0.65
+headland	0.65
+headquarter	0.65
+hearing	0.65
+heart	0.8
+heart shape	0.65
+heat	0.65
+heater	0.65
+heather	0.65
+hedge	0.65
+hedgehog	0.9
+heel	0.8
+helicopter	0.9
+heliport	0.65
+helmet	0.8
+help	0.8
+hen	0.65
+henna	0.65
+herb	0.8
+herd	0.8
+hermit crab	0.65
+hero	0.8
+heron	0.65
+hibiscus	0.65
+hibiscus flower	0.65
+hide	0.65
+high bar	0.65
+high heel	0.65
+highland	0.65
+highlight	0.65
+hike	0.8
+hiker	0.8
+hiking boot	0.65
+hiking equipment	0.65
+hill	0.8
+hill country	0.65
+hill station	0.65
+hillside	0.65
+hindu temple	0.65
+hinge	0.65
+hip	0.65
+hip hop artist	0.65
+hippo	0.65
+historian	0.65
+historic	0.8
+history	0.8
+hockey	0.65
+hockey arena	0.65
+hockey game	0.65
+hockey player	0.65
+hockey stick	0.65
+hoe	0.65
+hole	0.8
+vacation	0.8
+holly	0.65
+holothurian	0.65
+home	0.8
+home appliance	0.65
+home base	0.65
+home decor	0.8
+home interior	0.65
+home office	0.8
+home theater	0.65
+homework	0.65
+hummus	0.65
+honey	0.65
+beehive	0.65
+honeymoon	0.65
+hood	0.8
+hoodie	0.8
+hook	0.65
+jump	0.8
+horizon	0.65
+hornbill	0.65
+horned cow	0.65
+hornet	0.65
+horror	0.65
+horror film	0.65
+horse blanket	0.65
+horse cart	0.65
+horse farm	0.65
+horse ride	0.65
+horseback	0.65
+horseshoe	0.65
+hose	0.65
+hospital	0.8
+hospital bed	0.65
+hospital room	0.65
+host	0.65
+inn	0.8
+hot	0.8
+hot air balloon	0.65
+hot dog	0.85
+hot sauce	0.65
+hot spring	0.65
+hotel	0.8
+hotel lobby	0.65
+hotel room	0.89
+hotplate	0.65
+hourglass	0.65
+house	0.9
+house exterior	0.8
+houseplant	0.65
+hoverboard	0.65
+howler	0.65
+huddle	0.65
+hug	0.8
+hula hoop	0.65
+person	0.86
+humidifier	0.65
+hummingbird	0.77
+humpback whale	0.65
+hunt	0.65
+hunting lodge	0.65
+hurdle	0.65
+hurricane	0.65
+husky	0.65
+hut	0.65
+hyaena	0.65
+hybrid	0.65
+hydrangea	0.65
+hydrant	0.9
+seaplane	0.65
+ice	0.8
+ice bag	0.65
+polar bear	0.65
+ice cave	0.65
+icecream	0.9
+ice cream cone	0.65
+ice cream parlor	0.65
+ice cube	0.65
+ice floe	0.65
+ice hockey player	0.65
+ice hockey team	0.65
+lollipop	0.65
+ice maker	0.65
+rink	0.65
+ice sculpture	0.65
+ice shelf	0.65
+skate	0.65
+ice skating	0.65
+iceberg	0.65
+icicle	0.65
+icing	0.65
+icon	0.8
+id photo	0.65
+identity card	0.65
+igloo	0.65
+light	0.9
+iguana	0.65
+illuminate	0.65
+illustration	0.8
+image	0.8
+impala	0.65
+incense	0.65
+independence day	0.65
+individual	0.65
+indoor	0.8
+indoor rower	0.65
+induction cooker	0.65
+industrial area	0.65
+industry	0.65
+infantry	0.65
+inflatable boat	0.65
+information desk	0.65
+infrastructure	0.65
+ingredient	0.8
+inhalator	0.65
+injection	0.65
+injury	0.65
+ink	0.65
+inking pad	0.65
+inlet	0.65
+inscription	0.8
+insect	0.65
+install	0.65
+instrument	0.8
+insulated cup	0.65
+interaction	0.65
+interior design	0.8
+website	0.8
+intersection	0.8
+interview	0.65
+invertebrate	0.65
+invitation	0.65
+ipad	0.65
+iphone	0.8
+ipod	0.65
+iris	0.65
+iron	0.65
+ironing board	0.65
+irrigation system	0.65
+island	0.89
+islet	0.65
+isopod	0.65
+ivory	0.65
+ivy	0.65
+izakaya	0.65
+jack	0.65
+jackcrab	0.65
+jacket	0.8
+jacuzzi	0.65
+jade	0.65
+jaguar	0.65
+jail cell	0.65
+jam	0.65
+japanese garden	0.65
+jasmine	0.65
+jaw	0.65
+jay	0.65
+jazz	0.65
+jazz artist	0.65
+jazz fusion artist	0.65
+jeans	0.8
+jeep	0.65
+jelly	0.65
+jelly bean	0.65
+jellyfish	0.75
+jet	0.8
+motorboat	0.65
+jewel	0.8
+jewellery	0.88
+jewelry shop	0.65
+jigsaw puzzle	0.65
+rickshaw	0.65
+jockey	0.65
+jockey cap	0.65
+jog	0.65
+joint	0.65
+journalist	0.65
+joystick	0.65
+judge	0.65
+jug	0.65
+juggle	0.65
+juice	0.65
+juicer	0.65
+jujube	0.65
+jump rope	0.65
+jumpsuit	0.65
+jungle	0.8
+junkyard	0.65
+kale	0.65
+kaleidoscope	0.65
+kangaroo	0.88
+karaoke	0.65
+karate	0.65
+karting	0.65
+kasbah	0.65
+kayak	0.65
+kebab	0.65
+key	0.65
+keycard	0.65
+khaki	0.65
+kick	0.8
+kilt	0.65
+kimono	0.82
+kindergarden classroom	0.65
+kindergarten	0.65
+king	0.8
+king crab	0.65
+kiss	0.8
+kit	0.65
+kitchen	0.9
+kitchen cabinet	0.65
+kitchen counter	0.65
+kitchen floor	0.65
+kitchen hood	0.65
+kitchen island	0.65
+kitchen sink	0.65
+kitchen table	0.65
+kitchen utensil	0.65
+kitchen window	0.65
+kitchenware	0.65
+kite	0.83
+kiwi	0.65
+knee pad	0.65
+kneel	0.92
+knife	0.89
+rider	0.8
+knit	0.8
+knitting needle	0.65
+knob	0.65
+knocker	0.65
+knot	0.65
+koala	0.75
+koi	0.65
+ktv	0.65
+laboratory	0.65
+lab coat	0.65
+label	0.8
+labrador	0.65
+maze	0.65
+lace	0.8
+lace dress	0.65
+ladder	0.65
+ladle	0.65
+ladybird	0.85
+lagoon	0.65
+lake	0.8
+lake district	0.65
+lake house	0.65
+lakeshore	0.65
+lamb	0.65
+lamb chop	0.65
+lamp post	0.65
+lamp shade	0.65
+spear	0.65
+land	0.8
+land vehicle	0.65
+landfill	0.65
+landing	0.65
+landing deck	0.65
+landmark	0.65
+landscape	0.8
+landslide	0.65
+lanyard	0.65
+lantern	0.87
+lap	0.65
+laptop	0.79
+laptop keyboard	0.65
+larva	0.65
+lasagne	0.65
+laser	0.65
+lash	0.65
+lasso	0.65
+latch	0.65
+latex	0.65
+latte	0.65
+laugh	0.65
+launch	0.8
+launch event	0.65
+launch party	0.65
+laundromat	0.65
+laundry	0.65
+laundry basket	0.65
+laundry room	0.65
+lava	0.65
+lavender	0.83
+lawn	0.8
+lawn wedding	0.65
+lawyer	0.65
+lay	0.8
+lead	0.8
+lead singer	0.65
+lead to	0.7
+leader	0.65
+leak	0.65
+lean	0.8
+learn	0.65
+leash	0.65
+leather	0.8
+leather jacket	0.8
+leather shoe	0.65
+speech	0.8
+lecture hall	0.65
+lecture room	0.65
+ledge	0.65
+leftover	0.65
+leg	0.9
+legend	0.8
+legging	0.65
+legislative chamber	0.65
+lego	0.65
+legume	0.65
+lemon	0.7
+lemon juice	0.65
+lemonade	0.65
+lemur	0.65
+lens	0.65
+lens flare	0.65
+lentil	0.65
+leopard	0.87
+leotard	0.65
+tights	0.65
+leprechaun	0.65
+lesson	0.65
+letter	0.8
+mailbox	0.82
+letter logo	0.65
+lettering	0.8
+lettuce	0.65
+level	0.65
+library	0.9
+license	0.65
+license plate	0.65
+lichen	0.65
+lick	0.65
+lid	0.65
+lie	1
+life belt	0.65
+life jacket	0.65
+lifeboat	0.65
+lifeguard	0.65
+lift	0.65
+light fixture	0.65
+light show	0.65
+light switch	0.65
+lighting	0.8
+lightning	0.64
+lightning rod	0.65
+lilac	0.65
+lily	0.63
+limb	0.65
+lime	0.65
+limestone	0.65
+limo	0.65
+line	0.8
+line art	0.65
+line up	0.65
+linen	0.65
+liner	0.65
+lion	0.76
+lip balm	0.65
+lipstick	0.65
+liquid	0.65
+liquor store	0.65
+list	0.8
+litchi	0.65
+live	0.8
+livestock	0.65
+living room	0.8
+living space	0.65
+lizard	0.75
+load	0.65
+loading dock	0.65
+loafer	0.65
+hallway	0.8
+locate	0.65
+lock	0.65
+lock chamber	0.65
+locker	0.65
+loft	0.8
+log	0.65
+log cabin	0.65
+logo	0.8
+loki	0.65
+long hair	0.65
+longboard	0.65
+loom	0.65
+loop	0.65
+lose	0.65
+lottery	0.65
+lotus	0.65
+love	0.8
+loveseat	0.65
+luggage	0.87
+lumber	0.65
+lumberjack	0.65
+lunch	0.8
+lunch box	0.65
+lush	0.65
+luxury	0.65
+luxury yacht	0.65
+mac	0.65
+macadamia	0.65
+macaque	0.65
+macaroni	0.65
+macaw	0.65
+machete	0.65
+machine	0.8
+machine gun	0.65
+magazine	0.8
+magic	0.65
+magician	0.65
+magnet	0.65
+magnifying glass	0.65
+magnolia	0.65
+magpie	0.65
+mahjong	0.65
+mahout	0.65
+maid	0.65
+chain mail	0.65
+mail slot	0.65
+make	0.8
+makeover	0.65
+makeup artist	0.65
+makeup tool	0.65
+mallard	0.65
+mallard duck	0.65
+mallet	0.65
+mammal	0.65
+mammoth	0.65
+man	0.8
+management	0.65
+manager	0.8
+manatee	0.65
+mandala	0.65
+mandarin orange	0.65
+mandarine	0.65
+mane	0.65
+manga	0.8
+manger	0.65
+mango	0.82
+mangosteen	0.65
+mangrove	0.65
+manhattan	0.65
+manhole	0.65
+manhole cover	0.65
+manicure	0.8
+mannequin	0.89
+manor house	0.65
+mansion	0.8
+mantid	0.65
+mantle	0.65
+manufactured home	0.65
+manufacturing	0.65
+manuscript	0.65
+map	0.9
+maple	0.65
+maple leaf	0.65
+maple syrup	0.65
+maraca	0.65
+marathon	0.65
+marble	0.65
+march	0.8
+marching band	0.65
+mare	0.65
+marigold	0.65
+marine	0.65
+marine invertebrate	0.65
+marine mammal	0.65
+puppet	0.65
+mark	0.65
+market	0.8
+market square	0.65
+market stall	0.65
+marriage	0.65
+martial	0.65
+martial artist	0.65
+martial arts gym	0.65
+martini	0.65
+martini glass	0.65
+mascara	0.65
+mascot	0.8
+mashed potato	0.65
+masher	0.65
+mask	0.9
+massage	0.65
+mast	0.65
+mat	0.65
+matador	0.65
+match	0.8
+matchbox	0.65
+material	0.65
+mattress	0.9
+mausoleum	0.65
+maxi dress	0.65
+meal	0.8
+measuring cup	0.65
+measuring tape	0.65
+meat	0.8
+meatball	0.65
+mechanic	0.65
+mechanical fan	0.65
+medal	0.65
+media	0.8
+medical equipment	0.65
+medical image	0.65
+medical staff	0.65
+medicine cabinet	0.65
+medieval	0.8
+medina	0.65
+meditation	0.65
+meerkat	0.65
+meet	0.65
+melon	0.65
+monument	0.9
+menu	0.8
+mermaid	0.65
+net	0.73
+mess	0.65
+messenger bag	0.65
+metal	0.8
+metal artist	0.65
+metal detector	0.65
+meter	0.65
+mezzanine	0.65
+microphone	0.86
+microscope	0.65
+microwave	0.9
+midnight	0.65
+milestone	0.65
+military uniform	0.65
+milk	0.65
+milk can	0.65
+milk tea	0.65
+milkshake	0.65
+mill	0.65
+mine	0.65
+miner	0.65
+mineral	0.65
+mineral water	0.65
+miniskirt	0.65
+miniature	0.65
+minibus	0.65
+minister	0.65
+minivan	0.65
+mint	0.65
+mint candy	0.65
+mirror	0.9
+miss	0.65
+missile	0.65
+mission	0.65
+mistletoe	0.65
+mix	0.8
+mixer	0.65
+mixing bowl	0.65
+mixture	0.65
+moat	0.65
+mobility scooter	0.65
+model	0.8
+model car	0.65
+modern	0.8
+modern tower	0.65
+moisture	0.65
+mold	0.65
+molding	0.65
+mole	0.65
+monarch	0.8
+money	0.8
+monitor	0.9
+monk	0.65
+monkey	0.9
+monkey wrench	0.65
+monochrome	0.65
+monocycle	0.65
+monster truck	0.65
+moon	0.86
+moon cake	0.65
+moonlight	0.65
+moor	0.65
+moose	0.65
+swab	0.65
+moped	0.65
+morning	0.8
+morning fog	0.65
+morning light	0.65
+morning sun	0.65
+mortar	0.65
+mosaic	0.65
+mosque	0.86
+mosquito	0.65
+moss	0.8
+motel	0.8
+moth	0.65
+mother	0.8
+motherboard	0.65
+motif	0.65
+sport	0.8
+motor	0.65
+motorbike	0.65
+motorcycle	0.69
+motorcycle helmet	0.65
+motorcycle racer	0.65
+motorcyclist	0.65
+motorsport	0.65
+mound	0.65
+mountain	0.88
+mountain bike	0.65
+mountain biker	0.65
+mountain biking	0.65
+mountain gorilla	0.65
+mountain lake	0.65
+mountain landscape	0.65
+mountain pass	0.65
+mountain path	0.65
+mountain range	0.8
+mountain river	0.65
+mountain snowy	0.65
+mountain stream	0.65
+mountain view	0.65
+mountain village	0.65
+mountaineer	0.65
+mountaineering bag	0.65
+mouse	0.72
+mousepad	0.65
+mousetrap	0.65
+mouth	0.8
+mouthwash	0.65
+move	0.8
+movie poster	0.8
+movie ticket	0.65
+mower	0.65
+mp3 player	0.65
+mr	0.65
+mud	0.65
+muffin	0.65
+mug	0.9
+mulberry	0.65
+mulch	0.65
+mule	0.65
+municipality	0.65
+mural	0.8
+muscle	0.65
+muscle car	0.65
+museum	0.9
+mushroom	0.9
+music	0.8
+music festival	0.8
+music stool	0.65
+music studio	0.65
+music video performer	0.65
+musical keyboard	0.65
+musician	0.8
+mussel	0.65
+mustard	0.65
+mythology	0.65
+nacho	0.65
+nail polish	0.8
+nailfile	0.65
+nanny	0.65
+napkin	0.65
+narrow	0.8
+national flag	0.65
+nativity scene	0.65
+natural history museum	0.65
+nature	0.8
+nature reserve	0.65
+navigation	0.65
+navratri	0.65
+navy	0.65
+nebula	0.45
+neck	0.8
+neckband	0.65
+necklace	0.88
+neckline	0.65
+nectar	0.65
+nectarine	0.65
+needle	0.65
+neighbor	0.65
+neighbourhood	0.65
+neon	0.65
+neon light	0.65
+nerve	0.65
+nest	0.65
+new year	0.8
+newborn	0.8
+newfoundland	0.65
+newlywed	0.65
+news	0.65
+news conference	0.8
+newsstand	0.65
+night	0.8
+night market	0.65
+night sky	0.8
+night view	0.51
+nightclub	0.65
+nightstand	0.65
+noodle	0.8
+nose	0.65
+noseband	0.65
+note	0.8
+notebook	0.8
+notepad	0.65
+notepaper	0.65
+notice	0.65
+number icon	0.65
+nun	0.65
+nurse	0.8
+nursery	0.65
+nursing home	0.65
+nut	0.65
+nutcracker	0.65
+oak	0.65
+oak tree	0.65
+oar	0.65
+oasis	0.65
+oast house	0.65
+oatmeal	0.65
+oats	0.65
+obelisk	0.65
+observation tower	0.65
+observatory	0.65
+obstacle course	0.65
+sea	0.66
+octopus	0.65
+offer	0.8
+office	0.9
+office building	0.65
+office chair	0.65
+office cubicle	0.65
+office desk	0.65
+office supply	0.65
+office window	0.65
+officer	0.65
+official	0.8
+oil	0.8
+oil lamp	0.65
+oil painting	0.8
+oilrig	0.65
+okra	0.65
+old photo	0.65
+olive	0.65
+olive oil	0.65
+olive tree	0.65
+omelet	0.65
+onion	0.65
+onion ring	0.65
+opal	0.65
+open	0.8
+opening	0.8
+opening ceremony	0.65
+opera	0.65
+opera house	0.65
+operate	0.65
+operating room	0.65
+operation	0.65
+optical shop	0.65
+orangutan	0.65
+orange	0.81
+orange juice	0.65
+orange tree	0.65
+orangery	0.65
+orbit	0.65
+orchard	0.65
+orchestra pit	0.65
+orchid	0.65
+order	0.8
+organization	0.65
+origami	0.65
+ornament	0.8
+osprey	0.65
+ostrich	0.75
+otter	0.65
+out	0.65
+outcrop	0.65
+outdoor	0.8
+outhouse	0.65
+electric outlet	0.65
+outline	0.8
+oval	0.65
+oven	0.66
+overall	0.65
+overcoat	0.65
+overpass	0.65
+owl	0.65
+oyster	0.65
+teething ring	0.65
+pack	0.8
+package	0.65
+paddock	0.65
+police van	0.65
+padlock	0.65
+paella	0.65
+pagoda	0.9
+pain	0.65
+paint brush	0.65
+painter	0.8
+paisley bandanna	0.65
+palace	0.65
+palette	0.65
+paling	0.65
+pall	0.65
+palm tree	0.9
+pan	0.8
+pancake	0.65
+panda	0.85
+panel	0.8
+panorama	0.65
+pansy	0.65
+pant	0.8
+pantry	0.65
+pants	0.65
+pantyhose	0.65
+papaya	0.65
+paper	0.9
+paper bag	0.65
+paper cutter	0.65
+paper lantern	0.65
+paper plate	0.65
+paper towel	0.65
+paperback book	0.65
+paperweight	0.65
+parachute	0.65
+parade	0.8
+paradise	0.65
+parrot	0.65
+paramedic	0.65
+paraquet	0.65
+parasail	0.65
+paratrooper	0.65
+parchment	0.65
+parish	0.65
+park	0.8
+park bench	0.65
+parking	0.65
+parking garage	0.65
+parking meter	0.81
+parking sign	0.65
+parliament	0.65
+parsley	0.65
+participant	0.65
+partner	0.65
+partridge	0.65
+party	0.89
+party hat	0.65
+pass	0.8
+passage	0.65
+passbook	0.65
+passenger	0.8
+passenger ship	0.65
+passenger train	0.65
+passion fruit	0.65
+passport	0.79
+pasta	0.75
+paste	0.65
+pastry	0.65
+pasture	0.8
+patch	0.65
+patient	0.67
+pattern	0.8
+pavement	0.8
+pavilion	0.86
+paw	0.65
+pay	0.65
+payphone	0.65
+pea	0.65
+peace	0.65
+peach	0.65
+peacock	0.81
+peak	0.8
+peanut	0.65
+peanut butter	0.65
+pear	0.9
+pearl	0.65
+pebble	0.79
+pecan	0.65
+pedestrian	0.8
+pedestrian bridge	0.65
+pedestrian street	0.65
+peel	0.65
+peeler	0.65
+pegboard	0.65
+pegleg	0.65
+pelican	0.65
+pen	0.65
+penalty kick	0.65
+pencil	0.65
+pencil case	0.65
+pencil sharpener	0.65
+pencil skirt	0.65
+pendant	0.8
+pendulum	0.65
+penguin	0.77
+peninsula	0.65
+pennant	0.65
+penny	0.65
+piggy bank	0.65
+peony	0.65
+pepper	0.65
+pepper grinder	0.65
+peppercorn	0.65
+pepperoni	0.65
+perch	0.8
+perform	0.8
+performance	0.8
+performance arena	0.65
+perfume	0.74
+pergola	0.65
+persian cat	0.65
+persimmon	0.65
+personal care	0.65
+personal flotation device	0.65
+pest	0.65
+pet	0.6
+pet shop	0.65
+pet store	0.65
+petal	0.65
+petunia	0.65
+church bench	0.65
+pheasant	0.65
+phenomenon	0.65
+philosopher	0.65
+phone	0.8
+phonebook	0.65
+record player	0.65
+photo	0.8
+photo booth	0.65
+photo frame	0.65
+photography	0.8
+physicist	0.65
+physics laboratory	0.65
+pianist	0.65
+piano	0.89
+plectrum	0.8
+pick up	0.65
+pickle	0.65
+picnic	0.88
+picnic area	0.65
+picnic basket	0.65
+picnic table	0.65
+picture	0.9
+picture frame	0.75
+pie	0.65
+pigeon	0.65
+pilgrim	0.65
+tablet	0.8
+pillow	0.6
+pilot	0.65
+pilot boat	0.65
+pin	0.65
+pine	0.9
+pine cone	0.65
+pine forest	0.65
+pine nut	0.65
+pineapple	0.84
+table tennis table	0.65
+table tennis	0.65
+pink	0.8
+pint	0.65
+pipa	0.65
+pipe	0.8
+pipe bowl	0.65
+pirate	0.65
+pirate flag	0.65
+pirate ship	0.65
+pistachio	0.65
+ski slope	0.65
+pocket bread	0.65
+pitaya	0.65
+pitbull	0.65
+pitch	0.8
+pitcher	0.65
+pitcher plant	0.65
+pitchfork	0.65
+pizza	0.9
+pizza cutter	0.65
+pizza pan	0.65
+pizzeria	0.65
+placard	0.65
+place	0.8
+place mat	0.65
+plaid	0.8
+plain	0.65
+plan	0.8
+planet	0.8
+planet earth	0.8
+plank	0.65
+plant	0.8
+plantation	0.65
+planting	0.65
+plaque	0.65
+plaster	0.65
+plastic	0.8
+plasticine	0.65
+plateau	0.65
+platform	0.85
+platinum	0.65
+platter	0.65
+play	0.8
+play badminton	0.65
+play baseball	0.65
+play basketball	0.65
+play billiard	0.65
+play football	0.65
+play pong	0.65
+play tennis	0.65
+play volleyball	0.65
+player	0.8
+playground	0.8
+playhouse	0.65
+playing card	0.65
+playing chess	0.65
+playing golf	0.65
+playing mahjong	0.65
+playingfield	0.63
+playpen	0.65
+playroom	0.65
+plaza	0.65
+plier	0.7
+plot	0.65
+plow	0.65
+plug	0.65
+plug hat	0.65
+plum	0.65
+plumber	0.65
+plumbing fixture	0.65
+plume	0.65
+plywood	0.65
+pocket	0.65
+pocket watch	0.65
+pocketknife	0.65
+pod	0.65
+podium	0.8
+poetry	0.65
+poinsettia	0.65
+point	0.8
+pointer	0.65
+poker card	0.65
+poker chip	0.65
+poker table	0.65
+pole	0.65
+polecat	0.65
+police	0.9
+police car	0.9
+police dog	0.65
+police station	0.65
+politician	0.8
+polka dot	0.65
+pollen	0.65
+pollution	0.65
+polo	0.65
+polo neck	0.65
+polo shirt	0.65
+pomegranate	0.84
+pomeranian	0.65
+poncho	0.65
+pond	0.8
+ponytail	0.65
+poodle	0.81
+pool	0.8
+pop	0.8
+pop artist	0.8
+popcorn	0.82
+pope	0.65
+poppy	0.65
+porcelain	0.65
+porch	0.8
+pork	0.65
+porridge	0.65
+portable battery	0.65
+portal	0.65
+portfolio	0.65
+porthole	0.65
+portrait	0.8
+portrait session	0.65
+pose	0.8
+possum	0.65
+post	0.8
+post office	0.65
+stamp	0.88
+postcard	0.65
+poster	0.8
+poster page	0.65
+pot	0.7
+potato	0.65
+potato chip	0.65
+potato salad	0.65
+potholder	0.65
+potty	0.65
+pouch	0.65
+poultry	0.65
+pound	0.65
+pour	0.8
+powder	0.65
+power line	0.65
+power plugs and sockets	0.65
+power see	0.65
+power station	0.65
+practice	0.8
+Prague Castle	0.65
+prayer	0.65
+preacher	0.65
+premiere	0.8
+prescription	0.65
+show	1
+presentation	0.8
+president	0.8
+press room	0.65
+pressure cooker	0.65
+pretzel	0.65
+prince	0.8
+princess	0.8
+print	0.8
+printed page	0.65
+printer	0.74
+printing	0.65
+prison	0.65
+produce	0.65
+product	0.8
+profession	0.65
+professional	0.8
+professor	0.65
+project picture	0.65
+projection screen	0.65
+projector	0.65
+prom	0.65
+promenade	0.65
+propeller	0.65
+prophet	0.65
+proposal	0.65
+protective suit	0.65
+protest	0.8
+protester	0.8
+publication	0.65
+publicity portrait	0.65
+ice hockey	0.65
+pudding	0.65
+puddle	0.65
+puff	0.65
+puffin	0.65
+pug	0.65
+pull	0.8
+pulpit	0.65
+pulse	0.65
+pump	0.65
+pumpkin	0.85
+pumpkin pie	0.65
+pumpkin seed	0.65
+punch bag	0.65
+punch	0.65
+student	0.8
+purple	0.8
+push	0.65
+putt	0.65
+puzzle	0.65
+tower	0.8
+pyramid	0.65
+python	0.65
+qr code	0.65
+quail	0.65
+quarry	0.65
+quarter	0.8
+quartz	0.65
+queen	0.8
+quesadilla	0.65
+queue	0.65
+quiche	0.65
+quilt	0.65
+quilting	0.65
+quote	0.8
+rabbit	0.9
+raccoon	0.86
+race	0.8
+race track	0.65
+raceway	0.8
+race car	0.8
+racket	0.65
+radar	0.65
+radiator	0.65
+radio	0.65
+raft	0.65
+rag doll	0.65
+rail	0.65
+railcar	0.65
+railroad	0.64
+railroad bridge	0.65
+railway line	0.65
+railway station	0.8
+rain	0.8
+rain boot	0.65
+rainbow	0.87
+rainbow trout	0.65
+raincoat	0.65
+rainforest	0.8
+rainy	0.8
+raisin	0.65
+rake	0.65
+ram	0.65
+ramp	0.65
+rapeseed	0.65
+rapid	0.65
+rapper	0.65
+raspberry	0.65
+rat	0.87
+ratchet	0.65
+raven	0.65
+ravine	0.65
+ray	0.65
+razor	0.65
+razor blade	0.65
+read	0.8
+reading	0.65
+reamer	0.65
+rear	0.8
+rear light	0.65
+rear view	0.65
+rearview mirror	0.65
+receipt	0.7
+receive	0.65
+reception	0.65
+recipe	0.8
+record	0.65
+record producer	0.65
+recorder	0.75
+recording studio	0.65
+recreation room	0.65
+recreational vehicle	0.65
+rectangle	0.65
+recycling	0.65
+recycling bin	0.65
+red	0.85
+red carpet	0.8
+red flag	0.65
+red panda	0.65
+red wine	0.65
+redwood	0.65
+reed	0.65
+reef	0.65
+reel	0.65
+referee	0.65
+reflect	0.8
+reflection	0.8
+reflector	0.65
+register	0.65
+rein	0.65
+reindeer	0.65
+relax	0.65
+release	0.65
+relief	0.65
+religion	0.65
+religious	0.8
+relish	0.65
+remain	0.65
+remodel	0.65
+remote	0.71
+remove	0.65
+repair	0.65
+repair shop	0.65
+reptile	0.65
+rescue	0.65
+rescuer	0.65
+research	0.65
+researcher	0.65
+reservoir	0.65
+residence	0.65
+residential neighborhood	0.65
+resin	0.65
+resort	0.8
+resort town	0.65
+restaurant kitchen	0.65
+restaurant patio	0.65
+restroom	0.73
+retail	0.65
+retriever	0.65
+retro	0.8
+reveal	0.65
+rhinoceros	0.65
+rhododendron	0.65
+rib	0.65
+ribbon	0.8
+rice	0.8
+rice cooker	0.65
+rice field	0.65
+ride	0.8
+ridge	0.65
+riding	0.65
+rifle	0.65
+rim	0.65
+ring	0.9
+riot	0.65
+ripple	0.65
+rise	0.8
+rise building	0.65
+river	0.86
+river bank	0.65
+river boat	0.65
+river valley	0.65
+riverbed	0.65
+road	0.9
+road sign	0.65
+road trip	0.65
+roadside	0.65
+roast chicken	0.65
+robe	0.65
+robin	0.65
+robot	0.8
+stone	0.75
+rock arch	0.65
+rock artist	0.8
+rock band	0.65
+rock climber	0.65
+rock climbing	0.65
+rock concert	0.65
+rock face	0.65
+rock formation	0.65
+rocker	0.65
+rocket	0.65
+rocking chair	0.65
+rocky	0.8
+rodent	0.65
+rodeo	0.65
+rodeo arena	0.65
+roe	0.65
+roe deer	0.65
+roller	0.65
+coaster	0.65
+roller skate	0.65
+roller skates	0.65
+rolling pin	0.65
+romance	0.65
+romantic	0.8
+roof	0.88
+roof garden	0.65
+room	0.8
+room divider	0.65
+root	0.8
+root beer	0.65
+rope bridge	0.65
+rosary	0.65
+rose	0.9
+rosemary	0.65
+rosy cloud	0.65
+rottweiler	0.65
+round table	0.65
+router	0.65
+row	0.8
+rowan	0.65
+royal	0.8
+rubber stamp	0.65
+rubble	0.65
+rubik's cube	0.65
+ruby	0.65
+ruffle	0.65
+rugby	0.81
+rugby ball	0.65
+rugby player	0.65
+ruins	0.8
+ruler	0.65
+rum	0.65
+run	0.9
+runner	0.8
+running shoe	0.65
+rural	0.65
+rust	0.65
+rustic	0.8
+rye	0.65
+sack	0.65
+saddle	0.65
+saddlebag	0.65
+safari	0.65
+safe	0.65
+safety vest	0.65
+sage	0.65
+sail	0.8
+sailboat	0.9
+sailing	0.65
+sailor	0.65
+squirrel monkey	0.65
+sake	0.65
+salad	0.7
+salad bowl	0.65
+salamander	0.65
+salami	0.65
+sale	0.8
+salmon	0.65
+salon	0.65
+salsa	0.65
+salt	0.65
+salt and pepper shakers	0.65
+salt lake	0.65
+salt marsh	0.65
+salt shaker	0.65
+salute	0.65
+samoyed	0.65
+samurai	0.65
+sand	0.77
+sand bar	0.65
+sand box	0.65
+sand castle	0.65
+sand sculpture	0.65
+sandal	0.65
+sandwich	0.85
+sanitary napkin	0.65
+santa claus	0.65
+sapphire	0.65
+sardine	0.65
+sari	0.65
+sashimi	0.65
+satay	0.65
+satchel	0.65
+satellite	0.65
+satin	0.65
+sauce	0.8
+saucer	0.65
+sauna	0.65
+sausage	0.87
+savanna	0.65
+saw	0.65
+sawbuck	0.65
+sax	0.65
+saxophonist	0.65
+scaffold	0.65
+scale	0.65
+scale model	0.65
+scallop	0.65
+scar	0.65
+strawman	0.65
+scarf	0.8
+scene	0.8
+scenery	0.65
+schnauzer	0.65
+school	0.8
+school bus	0.65
+school uniform	0.65
+schoolhouse	0.65
+schooner	0.65
+science	0.65
+science fiction film	0.65
+science museum	0.65
+scientist	0.65
+scissors	0.9
+wall lamp	0.65
+scone	0.65
+scoop	0.65
+scooter	0.65
+score	0.8
+scoreboard	0.65
+scorpion	0.65
+scout	0.65
+scrambled egg	0.65
+scrap	0.65
+scraper	0.65
+scratch	0.65
+screen	0.8
+screen door	0.65
+screenshot	0.8
+screw	0.65
+screwdriver	0.65
+scroll	0.65
+scrub	0.65
+scrubbing brush	0.65
+sculptor	0.65
+sculpture	0.8
+sea cave	0.65
+sea ice	0.65
+sea lion	0.65
+sea turtle	0.65
+sea urchin	0.65
+seabass	0.65
+seabed	0.65
+seabird	0.65
+seafood	0.57
+seahorse	0.65
+seal	0.65
+sea view	0.8
+seashell	0.65
+seaside resort	0.65
+season	0.8
+seat	0.8
+seat belt	0.65
+seaweed	0.65
+secretary	0.65
+security	0.65
+sedan	0.76
+see	1
+seed	0.8
+seesaw	0.65
+segway	0.65
+selfie	0.58
+sell	0.8
+seminar	0.65
+sense	0.65
+sensor	0.65
+server	0.65
+server room	0.65
+service	0.8
+set	1
+sewing machine	0.65
+shadow	0.8
+shake	0.65
+shaker	0.65
+shampoo	0.65
+shape	0.8
+share	0.65
+shark	0.9
+sharpener	0.65
+sharpie	0.65
+shaver	0.65
+shaving cream	0.65
+shawl	0.65
+shear	0.65
+shears	0.65
+sheep	0.87
+sheet	0.8
+sheet music	0.9
+shelf	0.8
+shell	0.8
+shellfish	0.65
+shelter	0.65
+shelve	0.65
+shepherd	0.65
+sherbert	0.65
+shiba inu	0.65
+shine	0.8
+shipping	0.65
+shipping container	0.65
+shipwreck	0.65
+shipyard	0.65
+shirt	0.8
+shirtless	0.65
+shoal	0.65
+shoe	0.8
+shoe box	0.65
+shoe shop	0.65
+shoe tree	0.65
+shoot	0.8
+shooting basketball guard	0.65
+shop window	0.65
+shopfront	0.65
+shopper	0.65
+shopping	0.65
+shopping bag	0.65
+shopping basket	0.65
+shopping cart	0.65
+mall	0.65
+shopping street	0.65
+shore	0.8
+shoreline	0.65
+short	0.8
+short hair	0.65
+shorts	0.65
+shot glass	0.65
+shotgun	0.65
+shoulder	0.8
+shoulder bag	0.65
+shovel	0.65
+showcase	0.65
+shower	0.8
+shower cap	0.65
+shower curtain	0.65
+shower door	0.65
+shower head	0.65
+shredder	0.65
+shrew	0.65
+shrimp	0.87
+shrine	0.68
+shrub	0.8
+shutter	0.65
+siamese	0.65
+siberia	0.65
+sibling	0.65
+side	0.8
+side cabinet	0.65
+side dish	0.65
+sidecar	0.65
+sideline	0.65
+siding	0.65
+sign	0.8
+signage	0.65
+signal	0.65
+signature	0.65
+silk	0.65
+silk stocking	0.65
+silo	0.65
+silver	0.8
+silver medal	0.65
+silverware	0.65
+sing	0.65
+singe	0.99
+singer	0.8
+sink	0.77
+sip	0.65
+sit	0.9
+sitting	0.65
+skate park	0.65
+skateboard	0.88
+skateboarder	0.65
+skater	0.65
+skating rink	0.65
+skeleton	0.65
+sketch	0.9
+skewer	0.65
+ski	0.88
+ski boot	0.65
+ski equipment	0.65
+ski jacket	0.65
+ski lift	0.65
+ski pole	0.65
+ski resort	0.65
+snowboard	0.89
+skier	0.65
+skiing shoes	0.65
+skin	0.8
+skull	0.8
+skullcap	0.65
+sky	0.7
+sky tower	0.65
+skylight	0.65
+skyline	0.8
+skyscraper	0.9
+slalom	0.65
+slate	0.65
+sleigh	0.65
+sleep	0.8
+sleeping bag	0.65
+sleepwear	0.65
+sleeve	0.8
+slice	0.8
+slide	0.65
+slider	0.65
+sling	0.65
+slope	0.8
+slot	0.65
+slot machine	0.65
+sloth	0.65
+slow cooker	0.65
+slug	0.65
+slum	0.65
+smell	0.65
+smile	0.8
+smoke	0.8
+snack	0.8
+snail	0.65
+snake	0.77
+snapper	0.65
+snapshot	0.65
+snorkel	0.65
+snout	0.65
+snow	0.79
+snow leopard	0.65
+snow mountain	0.65
+snowball	0.65
+snowboarder	0.65
+snowfield	0.65
+snowflake	0.8
+snowman	0.65
+snowmobile	0.65
+snowplow	0.65
+snowshoe	0.65
+snowy	0.8
+soap	0.65
+soap bubble	0.65
+soap dispenser	0.65
+soccer goalkeeper	0.65
+socialite	0.65
+sock	0.65
+socket	0.65
+soda	0.65
+softball	0.65
+software	0.65
+solar battery	0.65
+soldier	0.8
+solo	0.65
+solution	0.65
+sombrero	0.65
+song	0.8
+sound	0.65
+soup	0.8
+soup bowl	0.65
+soupspoon	0.65
+sour cream	0.65
+souvenir	0.65
+soybean milk	0.65
+spa	0.8
+space	0.8
+space shuttle	0.65
+space station	0.65
+spacecraft	0.65
+spaghetti	0.85
+span	0.65
+wrench	0.65
+spark	0.65
+sparkle	0.65
+sparkler	0.65
+sparkling wine	0.65
+sparrow	0.52
+spatula	0.65
+speaker	0.65
+spectator	0.8
+speech bubble	0.65
+speed limit	0.65
+speed limit sign	0.65
+speedboat	0.65
+speedometer	0.65
+sphere	0.65
+spice	0.8
+spice rack	0.65
+spider	0.65
+spider web	0.65
+spike	0.65
+spin	0.65
+spinach	0.65
+spire	0.65
+splash	0.8
+sponge	0.65
+spoon	0.86
+sport association	0.65
+sport equipment	0.65
+sport team	0.8
+sports ball	0.56
+sports equipment	0.65
+sports meet	0.65
+sportswear	0.65
+dot	0.8
+spray	0.65
+spread	0.8
+spring	0.8
+spring roll	0.65
+sprinkle	0.65
+sprinkler	0.65
+sprout	0.65
+spruce	0.65
+spruce forest	0.65
+squad	0.65
+square	0.8
+squash	0.65
+squat	0.65
+squeeze	0.65
+squid	0.65
+squirrel	0.72
+water gun	0.65
+stab	0.65
+stable	0.65
+stack	0.8
+stadium	0.8
+staff	0.65
+stage	0.9
+stage light	0.65
+stagecoach	0.65
+stain	0.8
+stainless steel	0.65
+stair	0.8
+stairs	0.6
+stairwell	0.65
+stall	0.65
+stallion	0.65
+stand	0.8
+standing	0.65
+staple	0.65
+stapler	0.65
+star	0.8
+stare	0.65
+starfish	0.88
+starfruit	0.65
+starling	0.65
+state park	0.65
+state school	0.65
+station	0.8
+stationary bicycle	0.65
+stationery	0.65
+statue	0.89
+steak	0.85
+steak knife	0.65
+steam	0.65
+steam engine	0.65
+steam locomotive	0.65
+steam train	0.65
+steamed bread	0.65
+steel	0.65
+steering wheel	0.87
+stem	0.65
+stencil	0.65
+step stool	0.65
+stereo	0.65
+stethoscope	0.65
+stew	0.65
+stick	0.8
+stick insect	0.65
+sticker	0.8
+still life	0.65
+stilt	0.65
+stingray	0.65
+stir	0.65
+stirrer	0.65
+stirrup	0.65
+sew	0.65
+stock	0.65
+stocking	0.65
+stomach	0.75
+stone building	0.65
+stone carving	0.65
+stone house	0.65
+stone mill	0.65
+stool	0.54
+stop	1
+stop at	0.65
+stop light	0.65
+stop sign	0.75
+stop watch	0.65
+traffic light	0.75
+storage box	0.65
+storage room	0.65
+tank	0.65
+store	0.8
+storefront	0.65
+stork	0.65
+storm	0.8
+storm cloud	0.65
+stormy	0.65
+stove	0.8
+poker	0.65
+straddle	0.65
+strainer	0.65
+strait	0.65
+strap	0.65
+straw	0.65
+straw hat	0.65
+strawberry	0.9
+stream	0.9
+street art	0.62
+street artist	0.65
+street corner	0.65
+street dog	0.65
+street food	0.65
+street light	0.86
+street market	0.65
+street photography	0.65
+street scene	0.65
+street sign	0.65
+street vendor	0.65
+stretch	0.65
+stretcher	0.65
+strike	0.65
+striker	0.65
+string	0.65
+string cheese	0.65
+strip	0.65
+stripe	0.8
+stroll	0.65
+structure	0.8
+studio	0.8
+studio shot	0.65
+stuff	0.8
+stuffed animal	0.65
+stuffed toy	0.65
+stuffing	0.65
+stump	0.65
+stunning	0.65
+stunt	0.65
+stupa	0.65
+style	0.8
+stylus	0.65
+submarine	0.82
+submarine sandwich	0.65
+submarine water	0.65
+suburb	0.65
+subway	0.65
+subway station	0.65
+subwoofer	0.65
+succulent	0.65
+suede	0.65
+sugar	0.8
+sugar bowl	0.65
+sugar cane	0.65
+sugar cube	0.65
+suit	0.9
+suite	0.74
+summer	0.8
+summer evening	0.65
+summit	0.8
+sun	0.8
+sun hat	0.7
+sunbathe	0.65
+sunday	0.65
+sundial	0.65
+sunflower	0.89
+sunflower field	0.65
+sunflower seed	0.65
+sunglasses	0.8
+sunny	0.8
+sunrise	0.8
+sunset	0.8
+sunshade	0.65
+sunshine	0.8
+super bowl	0.65
+sports car	0.65
+superhero	0.65
+supermarket	0.9
+supermarket shelf	0.65
+supermodel	0.65
+supporter	0.65
+surf	0.8
+surface	0.8
+surfboard	0.84
+surfer	0.8
+surgeon	0.65
+surgery	0.65
+surround	0.8
+sushi	0.75
+sushi bar	0.65
+suspenders	0.65
+suspension	0.65
+suspension bridge	0.89
+suv	0.65
+swallow	0.65
+swallowtail butterfly	0.65
+swamp	0.65
+swan	0.82
+swan boat	0.65
+sweat pant	0.65
+sweatband	0.65
+sweater	0.8
+sweatshirt	0.65
+sweet	0.8
+sweet potato	0.65
+swim	0.8
+swim cap	0.65
+swimmer	0.65
+swimming hole	0.65
+swimming pool	0.84
+swing	0.65
+swing bridge	0.65
+swinge	0.65
+swirl	0.65
+switch	0.65
+swivel chair	0.65
+sword	0.65
+swordfish	0.65
+symbol	0.8
+symmetry	0.65
+synagogue	0.65
+syringe	0.65
+syrup	0.65
+system	0.8
+t shirt	0.8
+t-shirt	0.8
+tabasco sauce	0.65
+tabby	0.65
+table tennis racket	0.65
+table top	0.65
+tablecloth	0.65
+tablet computer	0.65
+tableware	0.65
+tachometer	0.65
+tackle	0.65
+taco	0.65
+tae kwon do	0.65
+tai chi	0.65
+tail	0.65
+tailor	0.65
+take	0.8
+takeoff	0.65
+talk	0.8
+tambourine	0.65
+tan	0.8
+tangerine	0.65
+tape	0.7
+tapestry	0.65
+tarmac	0.65
+taro	0.65
+tarp	0.65
+tart	0.65
+tassel	0.65
+taste	0.65
+tatami	0.65
+tattoo	0.9
+tattoo artist	0.65
+tavern	0.65
+tea	0.8
+tea bag	0.65
+tea party	0.65
+tea plantation	0.65
+tea pot	0.65
+tea set	0.65
+teach	0.65
+teacher	0.8
+teacup	0.65
+teal	0.65
+team photo	0.65
+team presentation	0.65
+tear	0.65
+technician	0.65
+technology	0.8
+teddy	0.74
+tee	0.65
+teenager	0.8
+telegraph pole	0.65
+zoom lens	0.65
+telescope	0.65
+television	0.9
+television camera	0.65
+television room	0.65
+television studio	0.65
+temperature	0.65
+temple	0.85
+tempura	0.65
+tennis	0.9
+tennis court	0.9
+tennis match	0.65
+tennis net	0.65
+tennis player	0.65
+tennis racket	0.63
+tent	0.82
+tequila	0.65
+terminal	0.65
+terrace	0.8
+terrain	0.65
+terrarium	0.65
+territory	0.65
+test	0.65
+test match	0.65
+test tube	0.65
+text	0.8
+text message	0.65
+textile	0.65
+texture	0.8
+thanksgiving	0.65
+thanksgiving dinner	0.65
+theater	0.8
+theatre actor	0.65
+therapy	0.65
+thermometer	0.65
+thermos	0.65
+thermos bottle	0.65
+thermostat	0.65
+thicket	0.65
+thimble	0.65
+thing	0.8
+thinking	0.65
+thistle	0.65
+throne	0.65
+throne room	0.65
+throw	0.8
+throw pillow	0.7
+thunder	0.65
+thunderstorm	0.65
+thyme	0.65
+tiara	0.65
+tick	0.65
+ticket	0.9
+ticket booth	0.65
+tide pool	0.65
+tie	0.74
+tiger	0.9
+tight	0.65
+tile	0.8
+tile flooring	0.65
+tile roof	0.65
+tile wall	0.58
+tin	0.65
+tinfoil	0.65
+tinsel	0.65
+tiramisu	0.65
+tire	0.65
+tissue	0.65
+toast	0.89
+toaster	0.75
+tobacco	0.65
+tobacco pipe	0.65
+toddler	0.8
+toe	0.65
+tofu	0.65
+toilet bowl	0.88
+toilet seat	0.65
+toiletry	0.65
+tokyo tower	0.65
+tomato	0.8
+tomato sauce	0.65
+tomato soup	0.65
+tomb	0.65
+tong	0.65
+tongs	0.65
+tool	0.65
+toolbox	0.65
+toothbrush	0.89
+toothpaste	0.65
+toothpick	0.65
+topiary garden	0.65
+topping	0.65
+torch	0.65
+tornado	0.65
+tortilla	0.65
+tortoise	0.65
+tote bag	0.65
+totem pole	0.65
+totoro	0.65
+toucan	0.65
+touch	0.8
+touchdown	0.8
+tour	0.8
+tour bus	0.65
+tour guide	0.65
+tourist	0.8
+tourist attraction	0.8
+tournament	0.65
+tow truck	0.65
+towel	0.87
+towel bar	0.65
+tower block	0.65
+tower bridge	0.65
+town	0.8
+town square	0.65
+toy	0.64
+toy car	0.65
+toy gun	0.65
+toyshop	0.65
+track	0.8
+tractor	0.87
+trade	0.65
+tradition	0.65
+traditional	0.8
+traffic	0.9
+traffic cone	0.65
+traffic congestion	0.65
+traffic jam	0.65
+traffic sign	0.65
+trail	0.8
+trailer	0.8
+trailer truck	0.65
+train	0.89
+train bridge	0.65
+train car	0.65
+train interior	0.65
+train track	0.65
+train window	0.65
+trainer	0.65
+training	0.8
+training bench	0.65
+training ground	0.65
+trolley	0.65
+trampoline	0.83
+transformer	0.65
+transparency	0.65
+travel	0.8
+tray	0.65
+treadmill	0.9
+treat	0.65
+tree	0.8
+tree branch	0.8
+tree farm	0.65
+tree frog	0.65
+tree house	0.65
+tree root	0.65
+tree trunk	0.65
+trial	0.65
+triangle	0.8
+triathlon	0.65
+tribe	0.65
+tributary	0.65
+trick	0.65
+tricycle	0.65
+trim	0.65
+trio	0.65
+tripod	0.65
+trombone	0.65
+troop	0.65
+trophy	0.78
+trophy cup	0.65
+tropic	0.8
+trout	0.65
+truck	0.9
+truck driver	0.65
+tub	0.8
+tube	0.65
+tugboat	0.65
+tulip	0.65
+tuna	0.65
+tundra	0.65
+tunnel	0.9
+turbine	0.65
+turkey	0.88
+turn	0.8
+turnip	0.65
+turquoise	0.65
+turret	0.65
+turtle	0.81
+tusk	0.65
+tv actor	0.65
+tv cabinet	0.65
+tv drama	0.65
+tv genre	0.65
+tv personality	0.65
+tv show	0.65
+tv sitcom	0.65
+tv tower	0.65
+twig	0.65
+twilight	0.65
+twin	0.65
+twine	0.65
+twist	0.65
+type	0.8
+type on	0.65
+typewriter	0.65
+ukulele	0.65
+ultraman	0.65
+umbrella	0.77
+underclothes	0.65
+underwater	0.65
+unicorn	0.65
+uniform	0.8
+universe	0.8
+university	0.8
+up	0.8
+urban	0.65
+urinal	0.65
+urn	0.65
+use	1
+utensil	0.65
+utility room	0.65
+vacuum	0.65
+valley	0.8
+valve	0.65
+vampire	0.65
+van	0.8
+vanilla	0.65
+vanity	0.65
+variety	0.8
+vase	0.85
+vault	0.65
+vector cartoon illustration	0.65
+vector icon	0.8
+vegetable	0.8
+vegetable garden	0.65
+vegetable market	0.65
+vegetation	0.65
+vehicle	0.8
+veil	0.65
+vein	0.65
+velvet	0.65
+vending machine	0.88
+vendor	0.65
+vent	0.65
+vespa	0.65
+vessel	0.65
+vest	0.8
+vet	0.65
+veteran	0.65
+veterinarians office	0.65
+viaduct	0.65
+video	0.8
+video camera	0.65
+video game	0.8
+videotape	0.65
+view mirror	0.65
+vigil	0.65
+villa	0.8
+village	0.8
+vine	0.8
+vinegar	0.65
+vineyard	0.65
+violence	0.65
+violet	0.65
+violin	0.68
+violinist	0.65
+violist	0.65
+vision	0.65
+visor	0.65
+vodka	0.65
+volcano	0.65
+volleyball	0.89
+volleyball court	0.65
+volleyball player	0.65
+volunteer	0.65
+voyage	0.65
+vulture	0.65
+waffle	0.65
+waffle iron	0.65
+wagon	0.65
+wagon wheel	0.65
+waist	0.65
+waiter	0.65
+waiting hall	0.65
+waiting room	0.65
+walk	0.8
+walking	0.65
+walking cane	0.65
+wall clock	0.65
+wallpaper	0.8
+walnut	0.9
+walrus	0.65
+war	0.8
+warehouse	0.65
+warm	0.8
+warning sign	0.65
+warrior	0.65
+warship	0.65
+warthog	0.65
+wash	0.65
+washer	0.65
+washing	0.65
+washing machine	0.81
+wasp	0.65
+waste	0.65
+waste container	0.65
+watch	0.8
+water	0.85
+water bird	0.65
+water buffalo	0.77
+water cooler	0.65
+water drop	0.8
+water feature	0.65
+water heater	0.65
+water level	0.65
+water lily	0.65
+water park	0.65
+water pipe	0.65
+water purifier	0.65
+water ski	0.65
+water sport	0.65
+water surface	0.65
+water tower	0.65
+watercolor	0.8
+watercolor illustration	0.8
+watercolor painting	0.8
+waterfall	0.9
+watering can	0.65
+watermark overlay stamp	0.65
+watermelon	0.89
+waterproof jacket	0.65
+waterway	0.65
+wave	0.8
+wax	0.65
+weapon	0.65
+wear	0.8
+weather	0.8
+vane	0.65
+web	0.65
+webcam	0.65
+wedding	0.88
+wedding ring	0.8
+wedding bouquet	0.65
+wedding cake	0.8
+wedding couple	0.65
+wedding invitation	0.65
+wedding party	0.65
+wedding photo	0.65
+wedding photographer	0.65
+wedding photography	0.65
+wedding reception	0.8
+wedge	0.65
+weed	0.65
+weight	0.8
+weight scale	0.65
+welder	0.65
+well	0.65
+western food	0.65
+western restaurant	0.65
+wet	0.8
+wet bar	0.65
+wet suit	0.65
+wetland	0.65
+wetsuit	0.65
+whale	0.65
+whale shark	0.65
+wheat	0.82
+wheat field	0.65
+wheel	0.8
+wheelchair	0.74
+wheelie	0.65
+whipped cream	0.65
+whisk	0.65
+whisker	0.65
+whiskey	0.65
+whistle	0.65
+white	0.85
+white house	0.65
+white wine	0.65
+whiteboard	0.85
+wicket	0.65
+wide	0.65
+wield	0.65
+wig	0.65
+Wii	0.7
+Wii controller	0.7
+wild	0.8
+wildebeest	0.65
+wildfire	0.65
+wildflower	0.65
+wildlife	0.65
+willow	0.87
+wind	0.8
+wind chime	0.65
+wind farm	0.65
+wind turbine	0.65
+windmill	0.89
+window	0.85
+window box	0.65
+window display	0.65
+window frame	0.65
+window screen	0.8
+window seat	0.65
+window sill	0.65
+wiper	0.65
+windshield	0.65
+windy	0.65
+wine bottle	0.65
+wine cooler	0.65
+wine cabinet	0.65
+wine cellar	0.65
+wine glass	0.65
+wine rack	0.65
+wine tasting	0.65
+winery	0.65
+wing	0.8
+winter	0.7
+winter melon	0.65
+winter morning	0.65
+winter scene	0.65
+winter sport	0.65
+winter storm	0.65
+wire	0.8
+wisteria	0.65
+witch	0.65
+witch hat	0.65
+wok	0.65
+wolf	0.9
+woman	0.8
+wood	0.8
+wood duck	0.65
+wood floor	0.66
+wood wall	0.57
+wood-burning stove	0.65
+wooden spoon	0.65
+woodland	0.65
+woodpecker	0.49
+woodworking plane	0.65
+wool	0.65
+job	0.8
+work card	0.65
+workbench	0.65
+worker	0.8
+workplace	0.65
+workshop	0.65
+world	0.8
+worm	0.65
+worship	0.65
+wound	0.65
+wrap	0.8
+wrap dress	0.65
+wrapping paper	0.65
+wrestle	0.65
+wrestler	0.65
+wrinkle	0.65
+wristband	0.65
+write	0.8
+writer	0.65
+writing	0.65
+writing brush	0.65
+writing desk	0.65
+yacht	0.8
+yak	0.65
+yard	0.8
+yellow	0.8
+yoga	0.86
+yoga mat	0.65
+yoghurt	0.65
+yoke	0.65
+yolk	0.65
+youth	0.65
+youth hostel	0.65
+yurt	0.65
+zebra	0.89
+zebra crossing	0.65
+zen garden	0.65
+zip	0.65
+zipper	0.65
+zombie	0.65
+zongzi	0.65
+zoo	0.76

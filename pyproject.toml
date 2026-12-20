@@ -5,18 +5,19 @@ build-backend = "hatchling.build"
 [project]
 name = "pypensieve"
 dynamic = ["version"]
-description = "A private photo library that runs on your own computer (early development)"
+description = "Find your photos by describing them: a private photo library that runs on your own computer"
 readme = "README.md"
 license = "Apache-2.0"
-license-files = ["LICENSE", "NOTICE"]
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_LICENSES.md"]
 authors = [
     { name = "Sutanu Bhowmick", email = "sutanu@sutanubhowmick.com" },
 ]
 requires-python = ">=3.11"
-keywords = ["photos", "photo library", "local-first", "privacy"]
+keywords = ["photos", "photo library", "photo search", "image search", "local-first", "privacy"]
 classifiers = [
-    "Development Status :: 2 - Pre-Alpha",
+    "Development Status :: 3 - Alpha",
     "Environment :: Console",
+    "Environment :: Web Environment",
     "Intended Audience :: End Users/Desktop",
     "Operating System :: MacOS",
     "Operating System :: Microsoft :: Windows",
@@ -25,7 +26,14 @@ classifiers = [
     "Topic :: Multimedia :: Graphics",
 ]
 dependencies = [
+    "ftfy>=6.1",
+    "numpy>=1.26",
+    "onnxruntime>=1.23.2",
     "pillow>=10.3",
+    "pillow-heif>=1.9",
+    "regex>=2024.4",
+    "requests>=2.32",
+    "streamlit>=1.68,<2",
 ]
 
 [project.optional-dependencies]
@@ -33,11 +41,13 @@ dev = [
     "pytest>=8.0",
     "ruff==0.16.7",
 ]
+docs = ["mkdocs>=1.6,<2", "mkdocs-material>=9.5"]  # MkDocs 2 drops plugins
 
 [project.scripts]
 pensieve = "pypensieve.cli:main"
 
 [project.urls]
+Documentation = "https://sutanubhowmick.github.io/pypensieve/"
 Repository = "https://github.com/sutanubhowmick/pypensieve"
 Issues = "https://github.com/sutanubhowmick/pypensieve/issues"
 Changelog = "https://github.com/sutanubhowmick/pypensieve/blob/main/CHANGELOG.md"

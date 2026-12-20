@@ -6,17 +6,18 @@ from PIL import Image
 
 from pypensieve import __version__
 from pypensieve.cli import main
+from pypensieve.home import MARKER
 from pypensieve.scan import DATE_CHANGED, DATE_TAKEN, EXIF_BLOCK, scan
 
 
-def make_photo(path, taken=None, changed=None, file_year=2015):
+def make_photo(path, taken=None, changed=None, file_year=2015, colour="red", size=(8, 8)):
     path.parent.mkdir(parents=True, exist_ok=True)
     exif = Image.Exif()
     if taken:
         exif[EXIF_BLOCK] = {DATE_TAKEN: taken}
     if changed:
         exif[DATE_CHANGED] = changed
-    Image.new("RGB", (8, 8), "red").save(path, exif=exif)
+    Image.new("RGB", size, colour).save(path, exif=exif)
     moment = datetime(file_year, 6, 15).timestamp()
     os.utime(path, (moment, moment))
 
@@ -47,12 +48,10 @@ def test_damaged_hidden_and_other_files(tmp_path):
     make_photo(tmp_path / ".hidden.jpg")
     make_photo(tmp_path / ".cache" / "a.jpg")
     (tmp_path / "damaged.jpg").write_bytes(b"not a photo")
-    (tmp_path / "phone.HEIC").write_bytes(b"")
     (tmp_path / "notes.txt").write_text("hello")
     result = scan(tmp_path)
     assert result.total == 0
     assert result.unreadable == 1
-    assert result.not_supported == 1
 
 
 def test_photos_are_not_changed(tmp_path):
@@ -74,11 +73,25 @@ def test_command(tmp_path, capsys):
     assert "1 photo with no date inside" in output
 
 
+def test_heic(tmp_path):
+    make_photo(tmp_path / "phone.HEIC", taken="2022:05:06 07:08:09")
+    result = scan(tmp_path)
+    assert result.years == {2022: 1}
+    assert result.from_file_date == 0
+
+
+def test_folders_that_are_not_entered(tmp_path):
+    make_photo(tmp_path / "Photos Library.photoslibrary" / "originals" / "a.jpg")
+    make_photo(tmp_path / "Pensieve" / "thumbnails" / "1.jpg")
+    (tmp_path / "Pensieve" / MARKER).write_text("ours")
+    result = scan(tmp_path)
+    assert result.total == 0
+    assert result.closed == [tmp_path / "Photos Library.photoslibrary"]
+
+
 def test_missing_folder(tmp_path, capsys):
-    with pytest.raises(SystemExit) as error:
-        main(["scan", str(tmp_path / "nowhere")])
-    assert error.value.code == 2
-    assert "folder not found" in capsys.readouterr().err
+    assert main(["scan", str(tmp_path / "nowhere")]) == 1
+    assert "Folder not found" in capsys.readouterr().err
 
 
 def test_version(capsys):
