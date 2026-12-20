@@ -14,7 +14,8 @@ You need Python 3.11 or newer.
 pipx install pypensieve
 ```
 
-`pip install pypensieve` works too. [Getting started](getting-started.md) explains each step.
+No `pipx` yet? [Getting started](getting-started.md#2-install) explains each step.
+`pip install pypensieve` works too.
 
 ## In thirty seconds
 

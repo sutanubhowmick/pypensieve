@@ -11,7 +11,26 @@
 ## 2. Install
 
 [pipx](https://pipx.pypa.io/stable/installation/) installs Python programs separately from each
-other, so Pensieve cannot disturb your other Python projects.
+other, so Pensieve cannot disturb your other Python projects. If you don't have it yet
+("command not found: pipx"), install it first.
+
+Mac, with [Homebrew](https://brew.sh/):
+
+```bash
+brew install pipx
+pipx ensurepath
+```
+
+Windows:
+
+```bash
+py -m pip install --user pipx
+py -m pipx ensurepath
+```
+
+Linux: see the [pipx page](https://pipx.pypa.io/stable/installation/).
+
+Open a new terminal, then install Pensieve:
 
 ```bash
 pipx install pypensieve
