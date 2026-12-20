@@ -8,14 +8,14 @@ uploaded, changed or moved.
 
 ## Install
 
-You need Python 3.11 or newer.
+You need Python 3.11, 3.12, 3.13 or 3.14, and [pipx](https://pipx.pypa.io/stable/how-to/install-pipx.html):
 
 ```bash
-pipx install pypensieve
+pipx install --python python3.14 pypensieve
 ```
 
-No `pipx` yet? [Getting started](getting-started.md#2-install) explains each step.
-`pip install pypensieve` works too.
+On Windows, write `--python 3.14`. [Install](install.md) explains each step for Mac, Windows and
+Linux, including Python and pipx.
 
 ## In thirty seconds
 
@@ -29,7 +29,8 @@ photos that are ready while it works on the rest.
 
 ## Where next
 
-- [Getting started](getting-started.md): install, choose your folder, first search.
+- [Install](install.md): Python, pipx and Pensieve, step by step.
+- [Getting started](getting-started.md): download the models, prepare your photos, first search.
 - [Using the app](app.md): search, timeline, tags, copying photos.
 - [Command line](command-line.md): the same without a browser.
 - [Problems and limits](problems.md): what it cannot do, and what to try when it goes wrong.

@@ -14,13 +14,33 @@ computer: your photos are never uploaded, changed or moved.
 
 ## Install
 
-You need Python 3.11 or newer, and [pipx](https://pipx.pypa.io/stable/installation/):
+You need Python 3.11, 3.12, 3.13 or 3.14. Python 3.15 does not work yet.
+
+**Mac**, with [Homebrew](https://brew.sh/):
 
 ```bash
-pipx install pypensieve
+brew install python@3.14 pipx
+pipx ensurepath
 ```
 
-`pip install pypensieve` works too.
+**Windows**, after installing Python 3.14 from [python.org](https://www.python.org/downloads/windows/):
+
+```bash
+py -3.14 -m pip install --user pipx
+py -3.14 -m pipx ensurepath
+```
+
+Open a new terminal, then install Pensieve with the same Python version:
+
+```bash
+pipx install --python python3.14 pypensieve
+```
+
+On Windows, write `--python 3.14`. For Linux, updates and other ways, see
+[Install](https://sutanubhowmick.github.io/pypensieve/install/).
+
+`pensieve --version` should print 0.1.0 or newer. If it prints 0.0.1, it was installed with a Python
+that is [too new](https://sutanubhowmick.github.io/pypensieve/install/#install-it-again-with-another-python).
 
 ## Start
 
@@ -28,8 +48,18 @@ pipx install pypensieve
 pensieve
 ```
 
-The app opens in your browser. The first time, it asks for your photo folder, downloads the
-models and starts to prepare your photos. You can already search the photos that are ready.
+The app opens in your browser. The first time, it asks for your photo folder, downloads the models
+(1.3 GB) and starts to prepare your photos. You can already search the photos that are ready.
+
+The same in the terminal:
+
+```bash
+pensieve download
+pensieve index ~/Pictures
+pensieve search "dog on a beach" --open
+```
+
+[Getting started](https://sutanubhowmick.github.io/pypensieve/getting-started/) explains each step.
 
 ## Good to know
 

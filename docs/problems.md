@@ -18,7 +18,13 @@ be slower.
 
 ## When it goes wrong
 
+**The command `pipx` is not found.** Install it first: see [Install](install.md). If you just did, open
+a new terminal.
+
 **The command `pensieve` is not found.** Run `pipx ensurepath`, then open a new terminal.
+
+**`pensieve --version` prints 0.0.1, or the installation fails.** Your Python is probably 3.15, which
+does not work yet. [Install it again with another Python](install.md#install-it-again-with-another-python).
 
 **The computer becomes slow while photos are prepared.** The models need up to about 3 GB of
 memory. Close other large programs, or press **Pause** and continue when you don't need the
