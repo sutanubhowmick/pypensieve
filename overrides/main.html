@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {% set paper = page.meta.citation if page and page.meta else none %}
+  {% if paper %}
+    <style>
+      .md-typeset pre > code { white-space: pre-wrap }
+      .md-typeset figure { width: 100%; margin: 1.2em 0 }
+      .md-typeset figure img { width: 100%; background: #fff; border-radius: 4px }
+      .md-typeset figcaption { max-width: none; text-align: left; font-style: normal; font-size: .72rem }
+      .md-typeset .eq { font: 1.15rem/1.7 "STIX Two Text", Georgia, "Times New Roman", serif; text-align: center }
+      .md-typeset .eq b { color: #c2570c }
+      .md-typeset .eq math { font-family: "STIX Two Math", math, serif }
+    </style>
+  {% endif %}
+  {% if paper and paper.draft %}
+    <meta name="robots" content="noindex">
+  {% elif paper %}
+    <meta name="citation_title" content="{{ paper.title }}">
+    <meta name="citation_author" content="{{ paper.author }}">
+    <meta name="citation_publication_date" content="{{ paper.date }}">
+    {% if paper.doi %}<meta name="citation_doi" content="{{ paper.doi }}">{% endif %}
+    <meta name="citation_pdf_url" content="{{ page.canonical_url }}{{ paper.pdf }}">
+  {% endif %}
+{% endblock %}

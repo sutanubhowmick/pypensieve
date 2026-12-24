@@ -35,6 +35,7 @@ photos that are ready while it works on the rest.
 - [Command line](command-line.md): the same without a browser.
 - [Problems and limits](problems.md): what it cannot do, and what to try when it goes wrong.
 - [How it works](how-it-works.md): the models, the database, speed and accuracy.
+- [White paper](paper/index.md): the ideas behind Pensieve, explained from the start.
 - [Privacy](privacy.md): what is stored, and when the internet is used.
 
 ## Credits

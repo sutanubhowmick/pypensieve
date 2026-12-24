@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the white paper below."
+title: pypensieve
+abstract: >-
+  A local photo app. It finds photos by a caption, an example photo, a date or a
+  tag. All photos stay on the user's own computer.
+authors:
+  - family-names: Bhowmick
+    given-names: Sutanu
+    orcid: "https://orcid.org/0000-0001-9350-4803"
+    website: "https://sutanubhowmick.com"
+license: Apache-2.0
+version: 0.1.0
+date-released: "2026-12-19"
+repository-code: "https://github.com/sutanubhowmick/pypensieve"
+url: "https://sutanubhowmick.github.io/pypensieve/"
+preferred-citation:
+  type: report
+  title: "Pensieve: finding a photo by describing it, on your own computer"
+  authors:
+    - family-names: Bhowmick
+      given-names: Sutanu
+      orcid: "https://orcid.org/0000-0001-9350-4803"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25603270"
+  url: "https://doi.org/10.5281/zenodo.25603270"

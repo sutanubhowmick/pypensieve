@@ -12,6 +12,9 @@ computer: your photos are never uploaded, changed or moved.
 
 **[Documentation](https://sutanubhowmick.github.io/pypensieve/)**
 
+The [white paper](https://sutanubhowmick.github.io/pypensieve/paper/) explains how it works, with
+pictures and simple maths.
+
 ## Install
 
 You need Python 3.11, 3.12, 3.13 or 3.14. Python 3.15 does not work yet.

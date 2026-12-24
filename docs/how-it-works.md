@@ -1,5 +1,8 @@
 # How it works
 
+This page is a summary. The [white paper](paper/index.md) explains the ideas from the start, with
+pictures and simple maths.
+
 ## Preparing a photo
 
 Each photo is read once, by two models:

@@ -8,6 +8,7 @@ edit_uri: ""
 
 theme:
   name: material
+  custom_dir: overrides
   features:
     - content.code.copy
     - navigation.sections
@@ -31,6 +32,7 @@ nav:
   - Command line: command-line.md
   - Problems and limits: problems.md
   - How it works: how-it-works.md
+  - White paper: paper/index.md
   - Privacy: privacy.md
   - About:
       - Licenses: licenses.md

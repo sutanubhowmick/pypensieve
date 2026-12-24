@@ -1,6 +1,6 @@
 # Photo credits
 
-The screenshots show a demo library of 60 photos from Wikimedia Commons. Their authors gave
+The screenshots and the [white paper](paper/index.md) show a demo library of 60 photos from Wikimedia Commons. Their authors gave
 them to everyone under [CC0](https://creativecommons.org/publicdomain/zero/1.0/), which asks for
 no credit. Thank you all the same.
 

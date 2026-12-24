@@ -58,6 +58,9 @@ path = "src/pypensieve/__init__.py"
 [tool.hatch.build.targets.wheel]
 packages = ["src/pypensieve"]
 
+[tool.hatch.build.targets.sdist]
+exclude = ["/docs/paper", "/overrides", "/scripts"]  # only for the website
+
 [tool.ruff]
 line-length = 100
 target-version = "py311"
